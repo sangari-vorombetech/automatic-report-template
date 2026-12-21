@@ -1,0 +1,707 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Automated Security Scan Report — Vorombetech Solutions</title>
+    <meta
+      name="description"
+      content="5-page pure HTML and CSS Automated Security Scanner Report Template in Vulnetra Orange palette covering Cover Page, Executive Management Summary, Discovered Endpoints & Scan Coverage, Detailed Vulnerability Findings, and End Page."
+    />
+    <meta property="og:title" content="Automated Security Scan Report — Vorombetech Solutions" />
+    <meta
+      property="og:description"
+      content="5-page pure HTML and CSS Automated Security Scanner Report Template covering Cover Page, Management Summary, Discovered Endpoints, Detailed Vulnerability Findings, and End Page."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="report-wrapper">
+      <div class="report-stack">
+        <!-- =================================================================
+             PAGE 01 — COVER PAGE
+             ================================================================= -->
+        <section class="report-sheet cover-sheet">
+          <div class="sheet-top-bar" aria-hidden="true"></div>
+          <div class="sheet-bottom-bar" aria-hidden="true"></div>
+
+          <!-- Subtle Corner Dot-Grid Accent -->
+          <div class="cover-decor" aria-hidden="true">
+            <div class="geo-dot-field"></div>
+          </div>
+
+          <header class="cover-top">
+            <div class="brand-lockup lg">
+              <svg width="32" height="32" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                <path d="M9 19.5C6.2 19.5 4 21.7 4 24.4C4 27 6.1 29 8.7 29H12.2" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" />
+                <path d="M27.3 29C29.9 29 32 26.9 32 24.2C32 21.6 29.9 19.5 27.3 19.5" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" />
+                <path d="M11 10.5L18 26.5L25 10.5" stroke="#EA580C" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+                <rect x="24.5" y="6" width="2.8" height="2.8" rx="0.5" fill="#EA580C" />
+                <rect x="28.5" y="7.5" width="2.2" height="2.2" rx="0.4" fill="#FB923C" />
+              </svg>
+              <div class="brand-text">
+                <span class="brand-main">VOROMBE</span><span class="brand-sub">TECH</span>
+                <div class="brand-tag">SOLUTIONS</div>
+              </div>
+            </div>
+            <div class="cover-tag">Confidential</div>
+          </header>
+
+          <div class="cover-center">
+            <div class="cover-eyebrow">Automated Security Assessment</div>
+            <h1 class="cover-title">
+              Automated Security
+              <span>Scanner Report</span>
+            </h1>
+            <div class="cover-divider" aria-hidden="true">
+              <div class="r-primary"></div>
+              <div class="r-secondary"></div>
+            </div>
+            <p class="cover-subtitle">
+              Continuous endpoint discovery, automated vulnerability probing, HTTP header hygiene
+              checks, and risk classification generated from verified scanner telemetry.
+            </p>
+          </div>
+
+          <div>
+            <div class="cover-spec-grid">
+              <div class="cover-spec-item">
+                <div class="spec-label">Target Organization</div>
+                <div class="spec-value">ATP HR TECH PVT LTD</div>
+              </div>
+              <div class="cover-spec-item">
+                <div class="spec-label">Target Base URL</div>
+                <div class="spec-value mono">https://app.at-people.com</div>
+              </div>
+              <div class="cover-spec-item">
+                <div class="spec-label">Scan ID &amp; Profile</div>
+                <div class="spec-value mono">SCN-2026-0842 · Full DAST</div>
+              </div>
+              <div class="cover-spec-item">
+                <div class="spec-label">Scan Date &amp; Duration</div>
+                <div class="spec-value">17 Feb 2026 · 42m 18s</div>
+              </div>
+            </div>
+
+            <footer class="cover-bottom-meta">
+              <span>Prepared by Vorombetech Solutions Pvt. Ltd.</span>
+              <span class="mono-accent">Automated Report · 05 Pages</span>
+            </footer>
+          </div>
+        </section>
+
+        <!-- =================================================================
+             PAGE 02 — MANAGEMENT SUMMARY
+             ================================================================= -->
+        <section class="report-sheet" id="management-summary">
+          <div class="sheet-top-bar" aria-hidden="true"></div>
+
+          <div>
+            <header class="sheet-header">
+              <div class="brand-lockup">
+                <svg width="24" height="24" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                  <path d="M9 19.5C6.2 19.5 4 21.7 4 24.4C4 27 6.1 29 8.7 29H12.2" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" />
+                  <path d="M27.3 29C29.9 29 32 26.9 32 24.2C32 21.6 29.9 19.5 27.3 19.5" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" />
+                  <path d="M11 10.5L18 26.5L25 10.5" stroke="#EA580C" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+                  <rect x="24.5" y="6" width="2.8" height="2.8" rx="0.5" fill="#EA580C" />
+                  <rect x="28.5" y="7.5" width="2.2" height="2.2" rx="0.4" fill="#FB923C" />
+                </svg>
+                <div class="brand-text">
+                  <span class="brand-main">VOROMBE</span><span class="brand-sub">TECH</span>
+                  <div class="brand-tag">SOLUTIONS</div>
+                </div>
+              </div>
+              <div class="sheet-header-meta">
+                <div class="sheet-header-client">ATP HR TECH PVT LTD</div>
+                <div>Automated Scanner Report <span class="mono-accent">SCN-2026-0842</span></div>
+              </div>
+            </header>
+
+            <div class="section-header">
+              <div class="section-kicker">Executive Risk &amp; Telemetry Overview</div>
+              <h2><span class="section-num">01</span>Management Summary</h2>
+            </div>
+
+            <p class="prose mb-md">
+              An automated security scan was executed against <strong>https://app.at-people.com</strong>
+              covering 86 discovered web and API endpoints. Across 12,480 automated probes, the
+              scanner identified <strong>10 findings</strong> requiring prioritized remediation across
+              input sanitization, object-level access control, and security header hardening.
+            </p>
+
+            <!-- Overall Posture Strip -->
+            <div class="posture-note mb-md">
+              <span><strong>Overall Risk Posture:</strong> Immediate action required for 1 Critical SQL Injection and 2 High findings before next production release.</span>
+              <span class="posture-tag">Risk Level: High</span>
+            </div>
+
+            <!-- 4-Column Key Telemetry Strip -->
+            <div class="kpi-strip mb-lg">
+              <div class="kpi-cell">
+                <div class="spec-label">Endpoints Scanned</div>
+                <div class="kpi-num">86</div>
+                <div class="kpi-sub">Web + REST API</div>
+              </div>
+              <div class="kpi-cell">
+                <div class="spec-label">Total Findings</div>
+                <div class="kpi-num">10</div>
+                <div class="kpi-sub">Verified Detections</div>
+              </div>
+              <div class="kpi-cell">
+                <div class="spec-label">Scan Duration</div>
+                <div class="kpi-num">42m</div>
+                <div class="kpi-sub">12,480 Requests</div>
+              </div>
+              <div class="kpi-cell">
+                <div class="spec-label">Peak CVSS Score</div>
+                <div class="kpi-num" style="color: var(--sev-critical);">9.8</div>
+                <div class="kpi-sub">Critical Exposure</div>
+              </div>
+            </div>
+
+            <!-- Simple Severity Distribution Bars -->
+            <div class="mb-lg">
+              <h3 class="sub-heading">
+                <span>Vulnerability Severity Distribution</span>
+                <span class="sub-heading-note">Total: 10 Findings (100%)</span>
+              </h3>
+              <div class="severity-chart-card">
+                <div class="bar-row">
+                  <span class="sev-label sev-critical">Critical</span>
+                  <div class="bar-track"><div class="bar-fill bg-critical" style="width: 10%;"></div></div>
+                  <span class="bar-count">1 (10.0%)</span>
+                </div>
+                <div class="bar-row">
+                  <span class="sev-label sev-high">High</span>
+                  <div class="bar-track"><div class="bar-fill bg-high" style="width: 20%;"></div></div>
+                  <span class="bar-count">2 (20.0%)</span>
+                </div>
+                <div class="bar-row">
+                  <span class="sev-label sev-medium">Medium</span>
+                  <div class="bar-track"><div class="bar-fill bg-medium" style="width: 30%;"></div></div>
+                  <span class="bar-count">3 (30.0%)</span>
+                </div>
+                <div class="bar-row">
+                  <span class="sev-label sev-low">Low</span>
+                  <div class="bar-track"><div class="bar-fill bg-low" style="width: 30%;"></div></div>
+                  <span class="bar-count">3 (30.0%)</span>
+                </div>
+                <div class="bar-row">
+                  <span class="sev-label sev-info">Info</span>
+                  <div class="bar-track"><div class="bar-fill bg-info" style="width: 10%;"></div></div>
+                  <span class="bar-count">1 (10.0%)</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Priority Action Summary Table -->
+            <div>
+              <h3 class="sub-heading">
+                <span>Recommended Remediation Timeline</span>
+                <span class="sub-heading-note">Risk-Based SLA</span>
+              </h3>
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Severity</th>
+                    <th style="width: 22%;">CVSS Range</th>
+                    <th class="num" style="width: 14%;">Count</th>
+                    <th style="width: 44%;">Action Window</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><span class="sev-label sev-critical">Critical</span></td>
+                    <td style="font-family: var(--font-mono);">9.0 – 10.0</td>
+                    <td class="num" style="font-weight: 700;">1</td>
+                    <td>Immediate hotfix within 24–48 hours</td>
+                  </tr>
+                  <tr>
+                    <td><span class="sev-label sev-high">High</span></td>
+                    <td style="font-family: var(--font-mono);">7.0 – 8.9</td>
+                    <td class="num" style="font-weight: 700;">2</td>
+                    <td>Patch in current sprint (within 7 days)</td>
+                  </tr>
+                  <tr>
+                    <td><span class="sev-label sev-medium">Medium</span></td>
+                    <td style="font-family: var(--font-mono);">4.0 – 6.9</td>
+                    <td class="num" style="font-weight: 700;">3</td>
+                    <td>Scheduled remediation within 30 days</td>
+                  </tr>
+                  <tr>
+                    <td><span class="sev-label sev-low">Low / Info</span></td>
+                    <td style="font-family: var(--font-mono);">0.0 – 3.9</td>
+                    <td class="num" style="font-weight: 700;">4</td>
+                    <td>Address during routine hardening cycle</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <footer class="sheet-footer">
+            <span class="footer-left">Confidential</span>
+            <span class="footer-page">Page 02</span>
+            <span>© 2026 Vorombetech Solutions Pvt. Ltd.</span>
+          </footer>
+        </section>
+
+        <!-- =================================================================
+             PAGE 03 — DISCOVERED ENDPOINTS & SCAN COVERAGE
+             ================================================================= -->
+        <section class="report-sheet" id="endpoint-scanner">
+          <div class="sheet-top-bar" aria-hidden="true"></div>
+
+          <div>
+            <header class="sheet-header">
+              <div class="brand-lockup">
+                <svg width="24" height="24" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                  <path d="M9 19.5C6.2 19.5 4 21.7 4 24.4C4 27 6.1 29 8.7 29H12.2" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" />
+                  <path d="M27.3 29C29.9 29 32 26.9 32 24.2C32 21.6 29.9 19.5 27.3 19.5" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" />
+                  <path d="M11 10.5L18 26.5L25 10.5" stroke="#EA580C" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+                  <rect x="24.5" y="6" width="2.8" height="2.8" rx="0.5" fill="#EA580C" />
+                  <rect x="28.5" y="7.5" width="2.2" height="2.2" rx="0.4" fill="#FB923C" />
+                </svg>
+                <div class="brand-text">
+                  <span class="brand-main">VOROMBE</span><span class="brand-sub">TECH</span>
+                  <div class="brand-tag">SOLUTIONS</div>
+                </div>
+              </div>
+              <div class="sheet-header-meta">
+                <div class="sheet-header-client">ATP HR TECH PVT LTD</div>
+                <div>Automated Scanner Report <span class="mono-accent">SCN-2026-0842</span></div>
+              </div>
+            </header>
+
+            <div class="section-header">
+              <div class="section-kicker">Automated Attack Surface Coverage</div>
+              <h2><span class="section-num">02</span>Discovered Endpoints &amp; Scan Coverage</h2>
+            </div>
+
+            <p class="prose mb-md">
+              The crawler and API discovery module mapped public web pages and authenticated REST
+              routes under <code class="inline-code">https://app.at-people.com</code>, recording
+              observed HTTP status codes, authentication context, and triggered security alerts per
+              endpoint.
+            </p>
+
+            <!-- 4-Column Crawl Summary -->
+            <div class="kpi-strip mb-lg">
+              <div class="kpi-cell">
+                <div class="spec-label">Total Routes</div>
+                <div class="kpi-num">86</div>
+                <div class="kpi-sub">100% Scanned</div>
+              </div>
+              <div class="kpi-cell">
+                <div class="spec-label">API Endpoints</div>
+                <div class="kpi-num">52</div>
+                <div class="kpi-sub">REST / JSON</div>
+              </div>
+              <div class="kpi-cell">
+                <div class="spec-label">Web Pages</div>
+                <div class="kpi-num">34</div>
+                <div class="kpi-sub">HTML / Forms</div>
+              </div>
+              <div class="kpi-cell">
+                <div class="spec-label">Avg Response</div>
+                <div class="kpi-num">148ms</div>
+                <div class="kpi-sub">0 Timeouts</div>
+              </div>
+            </div>
+
+            <!-- Scanned Endpoint Inventory Table -->
+            <div>
+              <h3 class="sub-heading">
+                <span>Monitored Endpoint Inventory &amp; Alert Summary</span>
+                <span class="sub-heading-note">Top Scanned Routes</span>
+              </h3>
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th style="width: 11%;">Method</th>
+                    <th style="width: 39%;">Endpoint Path</th>
+                    <th style="width: 13%;">HTTP Code</th>
+                    <th style="width: 15%;">Auth Mode</th>
+                    <th class="num" style="width: 10%;">Probes</th>
+                    <th class="num" style="width: 12%;">Alerts</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="method-code">POST</td>
+                    <td class="endpoint-path">/api/v1/employees/search</td>
+                    <td style="font-family: var(--font-mono);">200 / 500</td>
+                    <td>Bearer JWT</td>
+                    <td class="num">420</td>
+                    <td class="num sev-critical" style="font-weight: 700;">1</td>
+                  </tr>
+                  <tr>
+                    <td class="method-code">GET</td>
+                    <td class="endpoint-path">/api/v1/payroll/slip/{id}</td>
+                    <td style="font-family: var(--font-mono);">200 OK</td>
+                    <td>Bearer JWT</td>
+                    <td class="num">310</td>
+                    <td class="num sev-high" style="font-weight: 700;">1</td>
+                  </tr>
+                  <tr>
+                    <td class="method-code">GET</td>
+                    <td class="endpoint-path">/portal/help?q=</td>
+                    <td style="font-family: var(--font-mono);">200 OK</td>
+                    <td>Public</td>
+                    <td class="num">540</td>
+                    <td class="num sev-high" style="font-weight: 700;">1</td>
+                  </tr>
+                  <tr>
+                    <td class="method-code">POST</td>
+                    <td class="endpoint-path">/api/v1/user/email-update</td>
+                    <td style="font-family: var(--font-mono);">200 OK</td>
+                    <td>Session Cookie</td>
+                    <td class="num">280</td>
+                    <td class="num sev-medium" style="font-weight: 700;">1</td>
+                  </tr>
+                  <tr>
+                    <td class="method-code">OPTIONS</td>
+                    <td class="endpoint-path">/api/v1/tenant/config</td>
+                    <td style="font-family: var(--font-mono);">204 No Content</td>
+                    <td>Bearer JWT</td>
+                    <td class="num">160</td>
+                    <td class="num sev-medium" style="font-weight: 700;">1</td>
+                  </tr>
+                  <tr>
+                    <td class="method-code">GET</td>
+                    <td class="endpoint-path">/api/v1/reports/export</td>
+                    <td style="font-family: var(--font-mono);">200 / 500</td>
+                    <td>Bearer JWT</td>
+                    <td class="num">215</td>
+                    <td class="num sev-medium" style="font-weight: 700;">1</td>
+                  </tr>
+                  <tr>
+                    <td class="method-code">POST</td>
+                    <td class="endpoint-path">/auth/login</td>
+                    <td style="font-family: var(--font-mono);">200 / 401</td>
+                    <td>Public</td>
+                    <td class="num">390</td>
+                    <td class="num sev-low" style="font-weight: 700;">2</td>
+                  </tr>
+                  <tr>
+                    <td class="method-code">GET</td>
+                    <td class="endpoint-path">/public/exports/</td>
+                    <td style="font-family: var(--font-mono);">200 OK</td>
+                    <td>Public</td>
+                    <td class="num">125</td>
+                    <td class="num sev-low" style="font-weight: 700;">1</td>
+                  </tr>
+                  <tr>
+                    <td class="method-code">GET</td>
+                    <td class="endpoint-path">/robots.txt</td>
+                    <td style="font-family: var(--font-mono);">200 OK</td>
+                    <td>Public</td>
+                    <td class="num">18</td>
+                    <td class="num sev-info" style="font-weight: 700;">1</td>
+                  </tr>
+                  <tr>
+                    <td class="method-code">GET</td>
+                    <td class="endpoint-path">/api/v1/health</td>
+                    <td style="font-family: var(--font-mono);">200 OK</td>
+                    <td>Public</td>
+                    <td class="num">42</td>
+                    <td class="num" style="color: var(--ink-muted);">0</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <footer class="sheet-footer">
+            <span class="footer-left">Confidential</span>
+            <span class="footer-page">Page 03</span>
+            <span>© 2026 Vorombetech Solutions Pvt. Ltd.</span>
+          </footer>
+        </section>
+
+        <!-- =================================================================
+             PAGE 04 — DETAILED VULNERABILITY FINDINGS & EVIDENCE
+             ================================================================= -->
+        <section class="report-sheet" id="finding">
+          <div class="sheet-top-bar" aria-hidden="true"></div>
+
+          <div>
+            <header class="sheet-header">
+              <div class="brand-lockup">
+                <svg width="24" height="24" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                  <path d="M9 19.5C6.2 19.5 4 21.7 4 24.4C4 27 6.1 29 8.7 29H12.2" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" />
+                  <path d="M27.3 29C29.9 29 32 26.9 32 24.2C32 21.6 29.9 19.5 27.3 19.5" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" />
+                  <path d="M11 10.5L18 26.5L25 10.5" stroke="#EA580C" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+                  <rect x="24.5" y="6" width="2.8" height="2.8" rx="0.5" fill="#EA580C" />
+                  <rect x="28.5" y="7.5" width="2.2" height="2.2" rx="0.4" fill="#FB923C" />
+                </svg>
+                <div class="brand-text">
+                  <span class="brand-main">VOROMBE</span><span class="brand-sub">TECH</span>
+                  <div class="brand-tag">SOLUTIONS</div>
+                </div>
+              </div>
+              <div class="sheet-header-meta">
+                <div class="sheet-header-client">ATP HR TECH PVT LTD</div>
+                <div>Automated Scanner Report <span class="mono-accent">SCN-2026-0842</span></div>
+              </div>
+            </header>
+
+            <div class="section-header">
+              <div class="section-kicker">Verified Vulnerability Analysis</div>
+              <h2><span class="section-num">03</span>Detailed Vulnerability Findings &amp; Evidence</h2>
+            </div>
+
+            <!-- Primary Highlighted Finding -->
+            <h3 class="finding-title-lg">
+              <span class="mono-accent" style="margin-right: 8px;">SCN-001</span>
+              SQL Injection via Search Filter Parameter
+            </h3>
+
+            <div class="finding-meta-grid">
+              <div class="finding-meta-cell">
+                <div class="spec-label">Target Endpoint</div>
+                <div class="finding-meta-val" style="color: var(--brand-deep);">POST /api/v1/employees/search</div>
+              </div>
+              <div class="finding-meta-cell">
+                <div class="spec-label">CWE / OWASP</div>
+                <div class="finding-meta-val">CWE-89 · A05:2025</div>
+              </div>
+              <div class="finding-meta-cell">
+                <div class="spec-label">Severity</div>
+                <div class="finding-meta-val sev-label sev-critical" style="font-size: 12px;">Critical</div>
+              </div>
+              <div class="finding-meta-cell">
+                <div class="spec-label">CVSS v3.1</div>
+                <div class="finding-meta-val" style="color: var(--sev-critical);">9.8</div>
+              </div>
+            </div>
+
+            <p class="prose mb-md">
+              <strong>Observation:</strong> User input supplied in the
+              <code class="inline-code">departmentCode</code> JSON field is concatenated directly
+              into a backend SQL query without parameterization, triggering database syntax errors
+              and enabling unauthorized read/write access to employee and payroll records.
+            </p>
+
+            <!-- Request / Response Evidence -->
+            <div class="evidence-grid mb-md">
+              <div class="evidence-pane">
+                <div class="evidence-head">
+                  <span>Scanner Probe Request</span>
+                  <span class="evidence-accent">POST /search</span>
+                </div>
+                <div>
+                  POST /api/v1/employees/search HTTP/1.1<br />
+                  Host: app.at-people.com<br />
+                  Content-Type: application/json<br /><br />
+                  { "departmentCode": "<span class="evidence-mark">' OR 1=1--</span>" }
+                </div>
+              </div>
+              <div class="evidence-pane">
+                <div class="evidence-head">
+                  <span>Matched Response</span>
+                  <span class="evidence-alert">HTTP 500</span>
+                </div>
+                <div>
+                  HTTP/1.1 500 Internal Server Error<br />
+                  Content-Type: application/json<br /><br />
+                  { "error": "QueryFailedError", "detail": "<span class="evidence-mark">syntax error at or near 'OR'</span>" }
+                </div>
+              </div>
+            </div>
+
+            <div class="remedy-box mb-lg">
+              <div class="spec-label" style="color: var(--brand-deep); margin-bottom: 4px;">Recommended Fix</div>
+              <p class="prose" style="font-size: 13px;">
+                Use parameterized prepared statements or ORM query bindings for all user-supplied
+                inputs, validate <code class="inline-code">departmentCode</code> against an
+                allowlist, and suppress detailed database errors in production responses.
+              </p>
+            </div>
+
+            <!-- Remaining Findings Table -->
+            <div>
+              <h3 class="sub-heading">
+                <span>Complete Vulnerability Findings Ledger</span>
+                <span class="sub-heading-note">SCN-002 – SCN-010</span>
+              </h3>
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th style="width: 11%;">ID</th>
+                    <th style="width: 45%;">Vulnerability Title</th>
+                    <th style="width: 24%;">Endpoint</th>
+                    <th style="width: 12%;">Severity</th>
+                    <th class="num" style="width: 8%;">CVSS</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td style="font-family: var(--font-mono); font-weight: 600;">SCN-002</td>
+                    <td style="font-weight: 600; color: var(--ink);">Broken Object Level Authorization (IDOR)</td>
+                    <td class="endpoint-path">/api/v1/payroll/slip/{id}</td>
+                    <td><span class="sev-label sev-high">High</span></td>
+                    <td class="num" style="font-weight: 700;">8.2</td>
+                  </tr>
+                  <tr>
+                    <td style="font-family: var(--font-mono); font-weight: 600;">SCN-003</td>
+                    <td style="font-weight: 600; color: var(--ink);">Reflected Cross-Site Scripting (XSS)</td>
+                    <td class="endpoint-path">/portal/help?q=</td>
+                    <td><span class="sev-label sev-high">High</span></td>
+                    <td class="num" style="font-weight: 700;">7.4</td>
+                  </tr>
+                  <tr>
+                    <td style="font-family: var(--font-mono); font-weight: 600;">SCN-004</td>
+                    <td style="font-weight: 600; color: var(--ink);">Missing Anti-CSRF Token on Email Update</td>
+                    <td class="endpoint-path">/api/v1/user/email-update</td>
+                    <td><span class="sev-label sev-medium">Medium</span></td>
+                    <td class="num">6.1</td>
+                  </tr>
+                  <tr>
+                    <td style="font-family: var(--font-mono); font-weight: 600;">SCN-005</td>
+                    <td style="font-weight: 600; color: var(--ink);">Permissive CORS Origin Reflection</td>
+                    <td class="endpoint-path">/api/v1/tenant/config</td>
+                    <td><span class="sev-label sev-medium">Medium</span></td>
+                    <td class="num">5.4</td>
+                  </tr>
+                  <tr>
+                    <td style="font-family: var(--font-mono); font-weight: 600;">SCN-006</td>
+                    <td style="font-weight: 600; color: var(--ink);">Verbose Stack Trace Disclosure</td>
+                    <td class="endpoint-path">/api/v1/reports/export</td>
+                    <td><span class="sev-label sev-medium">Medium</span></td>
+                    <td class="num">5.3</td>
+                  </tr>
+                  <tr>
+                    <td style="font-family: var(--font-mono); font-weight: 600;">SCN-007–010</td>
+                    <td style="font-weight: 600; color: var(--ink);">Missing CSP/HSTS Headers, Directory Listing &amp; Server Banner</td>
+                    <td class="endpoint-path">/* &amp; /public/exports/</td>
+                    <td><span class="sev-label sev-low">Low / Info</span></td>
+                    <td class="num">0.0–3.7</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <footer class="sheet-footer">
+            <span class="footer-left">Confidential</span>
+            <span class="footer-page">Page 04</span>
+            <span>© 2026 Vorombetech Solutions Pvt. Ltd.</span>
+          </footer>
+        </section>
+
+        <!-- =================================================================
+             PAGE 05 — END PAGE
+             ================================================================= -->
+        <section class="report-sheet" id="end-page">
+          <div class="sheet-top-bar" aria-hidden="true"></div>
+          <div class="sheet-bottom-bar" aria-hidden="true"></div>
+
+          <header class="sheet-header">
+            <div class="brand-lockup">
+              <svg width="24" height="24" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                <path d="M9 19.5C6.2 19.5 4 21.7 4 24.4C4 27 6.1 29 8.7 29H12.2" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" />
+                <path d="M27.3 29C29.9 29 32 26.9 32 24.2C32 21.6 29.9 19.5 27.3 19.5" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" />
+                <path d="M11 10.5L18 26.5L25 10.5" stroke="#EA580C" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+                <rect x="24.5" y="6" width="2.8" height="2.8" rx="0.5" fill="#EA580C" />
+                <rect x="28.5" y="7.5" width="2.2" height="2.2" rx="0.4" fill="#FB923C" />
+              </svg>
+              <div class="brand-text">
+                <span class="brand-main">VOROMBE</span><span class="brand-sub">TECH</span>
+                <div class="brand-tag">SOLUTIONS</div>
+              </div>
+            </div>
+            <div class="sheet-header-meta">
+              <div class="sheet-header-client">ATP HR TECH PVT LTD</div>
+              <div>Automated Scanner Report <span class="mono-accent">SCN-2026-0842</span></div>
+            </div>
+          </header>
+
+          <div class="end-center">
+            <!-- Closing Banner with Company Eye-Shield Emblem -->
+            <div class="end-banner">
+              <div>
+                <div class="section-kicker" style="margin-bottom: 8px;">Scan Completion &amp; Sign-Off</div>
+                <h2 class="end-title">End of <span>Scan Report</span></h2>
+                <p class="end-body">
+                  All automated checks for <strong>https://app.at-people.com</strong> completed
+                  successfully. Please prioritize fixing Critical and High issues and schedule a
+                  verification re-scan once patches are deployed.
+                </p>
+              </div>
+
+              <div aria-hidden="true" style="display: flex; justify-content: flex-end;">
+                <svg width="152" height="114" viewBox="0 0 320 240" fill="none">
+                  <defs>
+                    <radialGradient id="closeShieldGrad" cx="50%" cy="48%" r="54%">
+                      <stop offset="0%" stop-color="#0891B2" />
+                      <stop offset="55%" stop-color="#0E4F6E" />
+                      <stop offset="100%" stop-color="#0F172A" />
+                    </radialGradient>
+                    <linearGradient id="closeOrangeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                      <stop offset="0%" stop-color="#EA580C" />
+                      <stop offset="50%" stop-color="#F97316" />
+                      <stop offset="100%" stop-color="#EA580C" />
+                    </linearGradient>
+                  </defs>
+                  <path d="M36 100C82 96 110 20 160 20C210 20 238 96 284 100C238 100 206 31 160 31C114 31 82 100 36 100Z" fill="url(#closeOrangeGrad)" />
+                  <path d="M16 113H48C88 113 114 45 160 45C206 45 232 113 272 113H304" stroke="url(#closeOrangeGrad)" stroke-width="10.5" stroke-linecap="round" />
+                  <path d="M32 129H58C94 129 116 193 160 193C204 193 226 129 262 129H288" stroke="url(#closeOrangeGrad)" stroke-width="10" stroke-linecap="round" />
+                  <path d="M48 142C88 146 114 218 160 218C206 218 232 146 272 142C232 142 204 207 160 207C116 207 88 142 48 142Z" fill="url(#closeOrangeGrad)" />
+                  <path d="M160 66C144 79 128 84 114 85V120C114 146 134 164 160 173C186 164 206 146 206 120V85C192 84 176 79 160 66Z" fill="url(#closeShieldGrad)" stroke="#0F172A" stroke-width="2.5" />
+                  <path d="M160 71C145.5 82.5 131 87 118.5 88V120C118.5 143.5 136 159.5 160 168C184 159.5 201.5 143.5 201.5 120V88C189 87 174.5 82.5 160 71Z" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-opacity="0.92" />
+                  <circle cx="160" cy="116" r="22" fill="#38BDF8" opacity="0.22" />
+                  <circle cx="160" cy="112" r="8.5" fill="#FFFFFF" />
+                  <path d="M155.5 118H164.5L167 135C167 135.8 166.3 136.5 165.5 136.5H154.5C153.7 136.5 153 135.8 153 135L155.5 118Z" fill="#FFFFFF" />
+                </svg>
+              </div>
+            </div>
+
+            <!-- Automated Scanner Disclaimer -->
+            <div class="disclaimer-box">
+              <div class="spec-label" style="color: var(--brand-deep); margin-bottom: 6px;">Automated Assessment Notice</div>
+              <p class="prose" style="font-size: 13px;">
+                Results in this report are generated by automated security scanning rules based on
+                HTTP response signatures and crawl telemetry observed during the scan window.
+                Automated checks do not replace manual business-logic penetration testing.
+              </p>
+            </div>
+
+            <!-- Contact Cards -->
+            <div class="contact-grid">
+              <div class="contact-card">
+                <div class="spec-label">Headquarters</div>
+                <div class="contact-val">Gurugram, India</div>
+                <div class="contact-sub">Security Operations Center</div>
+              </div>
+              <div class="contact-card">
+                <div class="spec-label">Support Line</div>
+                <div class="contact-val" style="font-family: var(--font-mono);">+91 7303933635</div>
+                <div class="contact-sub">24/7 Remediation Desk</div>
+              </div>
+              <div class="contact-card">
+                <div class="spec-label">Enterprise Email</div>
+                <div class="contact-val">Security Advisory</div>
+                <div class="contact-sub mono-accent">security@vorombetech.com</div>
+              </div>
+            </div>
+          </div>
+
+          <footer class="sheet-footer" style="margin-top: 0;">
+            <span class="footer-left">Confidential &amp; Proprietary</span>
+            <span class="footer-page">Page 05</span>
+            <span>© 2026 Vorombetech Solutions Pvt. Ltd.</span>
+          </footer>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

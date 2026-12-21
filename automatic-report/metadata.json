@@ -1,0 +1,6 @@
+{
+  "name": "Folio Studio",
+  "description": "Create, customize, preview, and export print-ready HTML and CSS report templates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

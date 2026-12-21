@@ -1,0 +1,1460 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Web Applications VAPT Report — ATP HR TECH PVT LTD</title>
+    <meta
+      name="description"
+      content="Web Applications Vulnerability Assessment and Penetration Testing Report prepared by Vorombetech Solutions Pvt. Ltd."
+    />
+    <meta property="og:title" content="Web Applications VAPT Report — ATP HR TECH PVT LTD" />
+    <meta
+      property="og:description"
+      content="Web Applications Vulnerability Assessment and Penetration Testing Report prepared by Vorombetech Solutions Pvt. Ltd."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./manual-vapt-report.css" />
+  </head>
+  <body>
+    <main class="report-wrapper">
+      <div class="report-stack">
+        <!-- =================================================================
+             PAGE 01 — TRENDING VULNETRA ORANGE BENTO COVER PAGE
+             ================================================================= -->
+        <section class="report-sheet cover-sheet">
+          <div class="top-accent-rule" aria-hidden="true"></div>
+          <div class="cover-dot-grid" aria-hidden="true"></div>
+          <div class="cover-bottom-bar" aria-hidden="true"></div>
+
+          <header class="cover-top">
+            <div class="brand-lockup large">
+              <svg width="34" height="34" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                <path d="M9 19.5C6.2 19.5 4 21.7 4 24.4C4 27 6.1 29 8.7 29H12.2" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" />
+                <path d="M27.3 29C29.9 29 32 26.9 32 24.2C32 21.6 29.9 19.5 27.3 19.5" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" />
+                <path d="M11 10.5L18 26.5L25 10.5" stroke="#EA580C" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+                <rect x="24.5" y="6" width="2.8" height="2.8" rx="0.5" fill="#EA580C" />
+                <rect x="28.5" y="7.5" width="2.2" height="2.2" rx="0.4" fill="#FB923C" />
+              </svg>
+              <div class="brand-text">
+                <span class="brand-main">VOROMBE</span><span class="brand-sub">TECH</span>
+                <div class="brand-tag">SOLUTIONS</div>
+              </div>
+            </div>
+            <div class="cover-classification">Confidential</div>
+          </header>
+
+          <div class="cover-hero-grid">
+            <div>
+              <div class="cover-kicker">Security Assessment Deliverable · v1.0</div>
+              <h1 class="cover-title">
+                Web Applications
+                <span>VAPT Report</span>
+              </h1>
+              <div class="cover-rule" aria-hidden="true">
+                <div class="r-primary"></div>
+                <div class="r-secondary"></div>
+              </div>
+              <p class="cover-lead">
+                Comprehensive Vulnerability Assessment and Penetration Testing findings, CVSS risk
+                classification, and actionable remediation roadmap.
+              </p>
+            </div>
+          </div>
+
+          <!-- Trending Bento Metadata Grid -->
+          <div class="cover-bento">
+            <div class="bento-client">
+              <div>
+                <div class="meta-micro label-orange-deep">Prepared Exclusively For</div>
+                <div class="client-name">ATP HR TECH PVT LTD</div>
+              </div>
+              <div class="client-doc-id">VOROMBETECH / ATP HR TECH PVT LTD / FEB 2026</div>
+            </div>
+
+            <div class="bento-right-stack">
+              <div class="bento-stat-card dark-accent">
+                <div>
+                  <div class="meta-micro">Assessment Summary</div>
+                  <div style="margin-top: 4px; font-size: 12px; color: #e4e4e7;">
+                    1 Critical · 3 High · 2 Med · 3 Low
+                  </div>
+                </div>
+                <div class="bento-big-num">09</div>
+              </div>
+
+              <div class="bento-stat-card">
+                <div>
+                  <div class="meta-micro">Assessment Schedule</div>
+                  <div style="margin-top: 4px; font-size: 13px; font-weight: 700; color: #18181b; font-variant-numeric: tabular-nums;">
+                    01 Feb 2026 – 13 Feb 2026
+                  </div>
+                </div>
+                <div style="font-family: var(--font-mono); font-size: 11px; font-weight: 700; color: #ea580c;">
+                  v1.0
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <footer class="cover-footer">
+            <div>
+              <div class="meta-micro">Prepared By</div>
+              <div class="cover-footer-val">Vorombetech Solutions Pvt. Ltd.</div>
+            </div>
+            <div>
+              <div class="meta-micro">Assessment Scope</div>
+              <div class="cover-footer-val">Web App &amp; API Security (Gray Box)</div>
+            </div>
+            <div class="cover-footer-right">
+              <div class="meta-micro">Release Status</div>
+              <div class="cover-footer-val">v1.0 / Stable</div>
+            </div>
+          </footer>
+        </section>
+
+        <!-- =================================================================
+             PAGE 02 — TABLE OF CONTENTS
+             ================================================================= -->
+        <section class="report-sheet" id="contents">
+          <div class="top-accent-rule" aria-hidden="true"></div>
+
+          <div>
+            <header class="sheet-header">
+              <div class="brand-lockup">
+                <svg width="24" height="24" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                  <path d="M9 19.5C6.2 19.5 4 21.7 4 24.4C4 27 6.1 29 8.7 29H12.2" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" />
+                  <path d="M27.3 29C29.9 29 32 26.9 32 24.2C32 21.6 29.9 19.5 27.3 19.5" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" />
+                  <path d="M11 10.5L18 26.5L25 10.5" stroke="#EA580C" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+                  <rect x="24.5" y="6" width="2.8" height="2.8" rx="0.5" fill="#EA580C" />
+                  <rect x="28.5" y="7.5" width="2.2" height="2.2" rx="0.4" fill="#FB923C" />
+                </svg>
+                <div class="brand-text">
+                  <span class="brand-main">VOROMBE</span><span class="brand-sub">TECH</span>
+                  <div class="brand-tag">SOLUTIONS</div>
+                </div>
+              </div>
+              <div class="sheet-header-meta">
+                <div class="sheet-header-client">ATP HR TECH PVT LTD</div>
+                <div>Security Assessment Report <span class="version-tag">v1.0</span></div>
+              </div>
+            </header>
+
+            <div class="section-heading">
+              <div class="section-kicker">Document Navigation</div>
+              <h2>Contents</h2>
+              <div class="heading-rule" aria-hidden="true"><div class="r-primary"></div><div class="r-secondary"></div></div>
+            </div>
+
+            <div class="toc-group">
+              <div class="toc-group-header">
+                <div>
+                  <div class="toc-group-kicker">High-Level Perspective</div>
+                  <a href="#management-summary" class="toc-group-title"><span class="toc-group-num">01</span>Management Summary</a>
+                </div>
+                <span class="toc-group-page">05</span>
+              </div>
+              <ul class="toc-list">
+                <li><a href="#scope-of-work" class="toc-link"><span class="toc-code">1.1</span><span>Scope of Work</span><span class="toc-dots"></span><span class="toc-page">05</span></a></li>
+                <li><a href="#type-of-assessment" class="toc-link"><span class="toc-code">1.2</span><span>Type of Assessment</span><span class="toc-dots"></span><span class="toc-page">05</span></a></li>
+                <li><a href="#approach" class="toc-link"><span class="toc-code">1.3</span><span>Methodology &amp; Approach</span><span class="toc-dots"></span><span class="toc-page">06</span></a></li>
+                <li><a href="#standards" class="toc-link"><span class="toc-code">1.4</span><span>Standards &amp; Frameworks Followed</span><span class="toc-dots"></span><span class="toc-page">07</span></a></li>
+                <li><a href="#severity-rating" class="toc-link"><span class="toc-code">1.5</span><span>Severity Rating Scale (CVSS)</span><span class="toc-dots"></span><span class="toc-page">07</span></a></li>
+                <li><a href="#summary-of-findings" class="toc-link"><span class="toc-code">1.6</span><span>Summary of Findings</span><span class="toc-dots"></span><span class="toc-page">08</span></a></li>
+                <li><a href="#graphical-summary" class="toc-link"><span class="toc-code">1.7</span><span>Tabular &amp; Graphical Summary</span><span class="toc-dots"></span><span class="toc-page">09</span></a></li>
+              </ul>
+            </div>
+
+            <div class="toc-group">
+              <div class="toc-group-header">
+                <div>
+                  <div class="toc-group-kicker">Detailed Vulnerability Analysis</div>
+                  <a href="#technical-report" class="toc-group-title"><span class="toc-group-num">02</span>Technical Report</a>
+                </div>
+                <span class="toc-group-page">10</span>
+              </div>
+              <ul class="toc-list">
+                <li><a href="#finding-2-1" class="toc-link"><span class="toc-code">2.1</span><span>Broken Access Control via Customer ID Manipulation Leading to Cross-Tenant Data Exposure (IDOR)</span><span class="toc-dots"></span><span class="toc-page">10</span></a></li>
+                <li><a href="#remaining-findings" class="toc-link"><span class="toc-code">2.2</span><span>Broken Access Control via Query ID Manipulation (IDOR)</span><span class="toc-dots"></span><span class="toc-page">11</span></a></li>
+                <li><a href="#remaining-findings" class="toc-link"><span class="toc-code">2.3</span><span>IDOR via Path Parameter Leading to Cross-Tenant Data Exposure</span><span class="toc-dots"></span><span class="toc-page">11</span></a></li>
+                <li><a href="#remaining-findings" class="toc-link"><span class="toc-code">2.4</span><span>Sensitive Data Exposure via API</span><span class="toc-dots"></span><span class="toc-page">11</span></a></li>
+                <li><a href="#remaining-findings" class="toc-link"><span class="toc-code">2.5</span><span>Arbitrary Input Accepted by API Endpoint</span><span class="toc-dots"></span><span class="toc-page">11</span></a></li>
+                <li><a href="#remaining-findings" class="toc-link"><span class="toc-code">2.6</span><span>Insecure CORS Configuration</span><span class="toc-dots"></span><span class="toc-page">11</span></a></li>
+                <li><a href="#remaining-findings" class="toc-link"><span class="toc-code">2.7</span><span>Security Misconfiguration — Content Security Policy (CSP) Not Implemented</span><span class="toc-dots"></span><span class="toc-page">11</span></a></li>
+                <li><a href="#remaining-findings" class="toc-link"><span class="toc-code">2.8</span><span>Security Misconfiguration — DNSSEC Not Implemented</span><span class="toc-dots"></span><span class="toc-page">11</span></a></li>
+                <li><a href="#remaining-findings" class="toc-link"><span class="toc-code">2.9</span><span>Source Code Disclosure</span><span class="toc-dots"></span><span class="toc-page">11</span></a></li>
+              </ul>
+            </div>
+
+            <div class="toc-group">
+              <div class="toc-group-header">
+                <div>
+                  <div class="toc-group-kicker">Reference Appendices</div>
+                  <a href="#appendix-a" class="toc-group-title"><span class="toc-group-num">03</span>Appendices</a>
+                </div>
+                <span class="toc-group-page">12</span>
+              </div>
+              <ul class="toc-list">
+                <li><a href="#appendix-a" class="toc-link"><span class="toc-code">03</span><span>Appendix A: OWASP Top Ten 2025</span><span class="toc-dots"></span><span class="toc-page">12</span></a></li>
+                <li><a href="#appendix-b" class="toc-link"><span class="toc-code">04</span><span>Appendix B: Types of Assessments</span><span class="toc-dots"></span><span class="toc-page">13</span></a></li>
+                <li><a href="#appendix-c" class="toc-link"><span class="toc-code">05</span><span>Appendix C: Severity Rating Details</span><span class="toc-dots"></span><span class="toc-page">14</span></a></li>
+              </ul>
+            </div>
+          </div>
+
+          <footer class="sheet-footer">
+            <span class="footer-classification">Confidential</span>
+            <span class="footer-page">Page 02</span>
+            <span>© 2026 Vorombetech Solutions Pvt. Ltd.</span>
+          </footer>
+        </section>
+
+        <!-- =================================================================
+             PAGE 03 — DOCUMENT DETAILS
+             ================================================================= -->
+        <section class="report-sheet" id="document-details">
+          <div class="top-accent-rule" aria-hidden="true"></div>
+
+          <div>
+            <header class="sheet-header">
+              <div class="brand-lockup">
+                <svg width="24" height="24" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                  <path d="M9 19.5C6.2 19.5 4 21.7 4 24.4C4 27 6.1 29 8.7 29H12.2" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" />
+                  <path d="M27.3 29C29.9 29 32 26.9 32 24.2C32 21.6 29.9 19.5 27.3 19.5" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" />
+                  <path d="M11 10.5L18 26.5L25 10.5" stroke="#EA580C" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+                  <rect x="24.5" y="6" width="2.8" height="2.8" rx="0.5" fill="#EA580C" />
+                  <rect x="28.5" y="7.5" width="2.2" height="2.2" rx="0.4" fill="#FB923C" />
+                </svg>
+                <div class="brand-text"><span class="brand-main">VOROMBE</span><span class="brand-sub">TECH</span><div class="brand-tag">SOLUTIONS</div></div>
+              </div>
+              <div class="sheet-header-meta"><div class="sheet-header-client">ATP HR TECH PVT LTD</div><div>Security Assessment Report <span class="version-tag">v1.0</span></div></div>
+            </header>
+
+            <div class="section-heading">
+              <div class="section-kicker">Governance &amp; Metadata</div>
+              <h2>Document Details</h2>
+              <div class="heading-rule" aria-hidden="true"><div class="r-primary"></div><div class="r-secondary"></div></div>
+            </div>
+
+            <div class="mb-section">
+              <h3 class="sub-heading">Document Version Control</h3>
+              <dl class="kv-list">
+                <div class="kv-row"><dt>Document Title</dt><dd class="mono">Security Assessment Report — Web Applications VAPT</dd></div>
+                <div class="kv-row"><dt>Document ID</dt><dd class="mono">VOROMBETECH / ATP HR TECH PVT LTD / FEB 2026</dd></div>
+                <div class="kv-row"><dt>Version Control</dt><dd class="mono">v1.0 / Stable</dd></div>
+                <div class="kv-row"><dt>Last Edited</dt><dd class="mono">18 Feb 2026</dd></div>
+              </dl>
+            </div>
+
+            <div class="mb-section">
+              <h3 class="sub-heading">Document Submission Details</h3>
+              <dl class="kv-list">
+                <div class="kv-row"><dt>Client Organization</dt><dd>ATP HR TECH PVT LTD</dd></div>
+                <div class="kv-row"><dt>Classification</dt><dd>Confidential</dd></div>
+                <div class="kv-row"><dt>Document Reference</dt><dd>VOROMBETECH / ATP HR TECH PVT LTD / FEB 2026</dd></div>
+                <div class="kv-row"><dt>Contact Number</dt><dd>9513893748</dd></div>
+                <div class="kv-row"><dt>Email Address</dt><dd>kshitij@yahoo.com</dd></div>
+              </dl>
+            </div>
+
+            <div class="grid-2">
+              <div class="surface-box orange-tint">
+                <div class="meta-micro label-orange-deep">Document Prepared By</div>
+                <div class="signoff-name">Pavan Kumar</div>
+                <div class="signoff-role">Cyber Security Consultant · Vorombetech Solutions</div>
+              </div>
+              <div class="surface-box">
+                <div class="meta-micro label-orange">Document Approved By</div>
+                <div class="signoff-name">K Dinesh</div>
+                <div class="signoff-role">Security Assessment Lead · Vorombetech Solutions</div>
+              </div>
+            </div>
+          </div>
+
+          <footer class="sheet-footer">
+            <span class="footer-classification">Confidential</span>
+            <span class="footer-page">Page 03</span>
+            <span>© 2026 Vorombetech Solutions Pvt. Ltd.</span>
+          </footer>
+        </section>
+
+        <!-- =================================================================
+             PAGE 04 — LEGAL NOTICE & CONFIDENTIALITY
+             ================================================================= -->
+        <section class="report-sheet" id="notice">
+          <div class="top-accent-rule" aria-hidden="true"></div>
+
+          <div>
+            <header class="sheet-header">
+              <div class="brand-lockup">
+                <svg width="24" height="24" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                  <path d="M9 19.5C6.2 19.5 4 21.7 4 24.4C4 27 6.1 29 8.7 29H12.2" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" />
+                  <path d="M27.3 29C29.9 29 32 26.9 32 24.2C32 21.6 29.9 19.5 27.3 19.5" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" />
+                  <path d="M11 10.5L18 26.5L25 10.5" stroke="#EA580C" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+                  <rect x="24.5" y="6" width="2.8" height="2.8" rx="0.5" fill="#EA580C" />
+                  <rect x="28.5" y="7.5" width="2.2" height="2.2" rx="0.4" fill="#FB923C" />
+                </svg>
+                <div class="brand-text"><span class="brand-main">VOROMBE</span><span class="brand-sub">TECH</span><div class="brand-tag">SOLUTIONS</div></div>
+              </div>
+              <div class="sheet-header-meta"><div class="sheet-header-client">ATP HR TECH PVT LTD</div><div>Security Assessment Report <span class="version-tag">v1.0</span></div></div>
+            </header>
+
+            <div class="section-heading">
+              <div class="section-kicker">Terms of Distribution</div>
+              <h2>Legal Notice &amp; Confidentiality</h2>
+              <div class="heading-rule" aria-hidden="true"><div class="r-primary"></div><div class="r-secondary"></div></div>
+            </div>
+
+            <p class="prose">
+              This document is the intellectual property of <strong>Vorombetech Solutions Pvt. Ltd.</strong>
+              It is received in strict confidence by ATP HR TECH PVT LTD and its contents may not
+              be disclosed, reproduced, or distributed to third parties without the prior written
+              consent of Vorombetech Solutions.
+            </p>
+            <p class="prose">
+              Nothing in this document constitutes a guarantee, warranty, or license, expressed or
+              implied. Vorombetech Solutions disclaims all liability for any such warranties and
+              licenses, including without limitation fitness for a particular purpose,
+              merchantability, non-infringement of intellectual property, or indemnity. The reader
+              is advised that third parties may hold intellectual property rights relevant to
+              technologies referenced herein and should consult legal counsel where applicable.
+            </p>
+            <p class="prose">
+              Vorombetech Solutions reserves the right to revise this document at any time without
+              prior notice. While every effort has been made to verify the accuracy of findings
+              observed during the engagement window, Vorombetech Solutions assumes no responsibility
+              for changes introduced to target environments subsequent to testing completion.
+            </p>
+
+            <div class="legal-meta">
+              <p><strong>Copyright:</strong> © 2026 Vorombetech Solutions Pvt. Ltd. All rights reserved.</p>
+              <p><strong>Trademarks:</strong> All other product, framework, and corporate names mentioned are trademarks of their respective owners and are used solely for identification and explanation without intent to infringe.</p>
+            </div>
+
+            <div class="consultant-strip">
+              <div>
+                <div class="meta-micro label-orange-deep">Cyber Security Consultant</div>
+                <div class="signoff-name">Bikkina Pavankumar</div>
+                <div class="consultant-phone">+91 7303933635</div>
+              </div>
+              <div class="cover-footer-right">
+                <div class="meta-micro">Vorombetech Solutions Pvt. Ltd.</div>
+                <p class="muted-note" style="margin-top: 6px; font-size: 12px;">
+                  Intellect Building, 2nd Floor, 249 Udyog Vihar, Phase-IV, Gurugram, Haryana 122022
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <footer class="sheet-footer">
+            <span class="footer-classification">Confidential</span>
+            <span class="footer-page">Page 04</span>
+            <span>© 2026 Vorombetech Solutions Pvt. Ltd.</span>
+          </footer>
+        </section>
+
+        <!-- =================================================================
+             PAGE 05 — 01. MANAGEMENT SUMMARY
+             ================================================================= -->
+        <section class="report-sheet" id="management-summary">
+          <div class="top-accent-rule" aria-hidden="true"></div>
+
+          <div>
+            <header class="sheet-header">
+              <div class="brand-lockup">
+                <svg width="24" height="24" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                  <path d="M9 19.5C6.2 19.5 4 21.7 4 24.4C4 27 6.1 29 8.7 29H12.2" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" />
+                  <path d="M27.3 29C29.9 29 32 26.9 32 24.2C32 21.6 29.9 19.5 27.3 19.5" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" />
+                  <path d="M11 10.5L18 26.5L25 10.5" stroke="#EA580C" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+                  <rect x="24.5" y="6" width="2.8" height="2.8" rx="0.5" fill="#EA580C" />
+                  <rect x="28.5" y="7.5" width="2.2" height="2.2" rx="0.4" fill="#FB923C" />
+                </svg>
+                <div class="brand-text"><span class="brand-main">VOROMBE</span><span class="brand-sub">TECH</span><div class="brand-tag">SOLUTIONS</div></div>
+              </div>
+              <div class="sheet-header-meta"><div class="sheet-header-client">ATP HR TECH PVT LTD</div><div>Security Assessment Report <span class="version-tag">v1.0</span></div></div>
+            </header>
+
+            <div class="section-heading">
+              <div class="section-kicker">High-Level Perspective</div>
+              <h2><span class="section-num">01</span>Management Summary</h2>
+              <div class="heading-rule" aria-hidden="true"><div class="r-primary"></div><div class="r-secondary"></div></div>
+            </div>
+
+            <div class="mb-section">
+              <p class="prose">
+                <strong>ATP HR TECH PVT LTD</strong> engaged Vorombetech Solutions to conduct a
+                comprehensive web application security assessment covering the in-scope targets
+                listed below. The objective of the engagement was to identify exploitable
+                vulnerabilities, evaluate tenant isolation and access controls, and provide
+                prioritized remediation guidance.
+              </p>
+              <p class="prose">
+                Testing was executed from <strong>01 Feb 2026 to 16 Feb 2026</strong> emulating
+                both an unauthenticated external adversary and an authenticated low-privilege user.
+                Strict care was maintained throughout testing to avoid service disruption or
+                modification of production records.
+              </p>
+            </div>
+
+            <div class="mb-section">
+              <h3 class="sub-heading" id="scope-of-work"><span class="sub-code">1.1</span>Scope of Work</h3>
+              <p class="muted-note mb-sm">
+                This penetration test and vulnerability assessment was strictly limited to the
+                following client application and endpoints:
+              </p>
+              <div class="surface-box orange-tint">
+                <div class="meta-micro label-orange-deep">Application Name</div>
+                <div class="signoff-name" style="font-size: 16px;">ATP HR TECH PVT LTD</div>
+                <div class="scope-divider">
+                  <div class="meta-micro label-orange-deep">In-Scope Target URLs</div>
+                  <ul class="scope-urls">
+                    <li>https://reflect-admin-dev.at-people.com</li>
+                    <li>https://admin-atp-dev.at-people.com</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <h3 class="sub-heading" id="type-of-assessment"><span class="sub-code">1.2</span>Type of Assessment</h3>
+              <p class="muted-note mb-sm">
+                For this engagement, testing activities encompassed the following assessment categories:
+              </p>
+              <div class="grid-3 mb-md">
+                <div class="outline-box">
+                  <div class="step-num">01</div>
+                  <div class="step-title">Gray Box Assessment</div>
+                  <p class="step-desc">Authenticated evaluation with least-privilege credentials.</p>
+                </div>
+                <div class="outline-box">
+                  <div class="step-num">02</div>
+                  <div class="step-title">Vulnerability Assessment</div>
+                  <p class="step-desc">Systematic identification and CVSS scoring of weaknesses.</p>
+                </div>
+                <div class="outline-box">
+                  <div class="step-num">03</div>
+                  <div class="step-title">Penetration Testing</div>
+                  <p class="step-desc">Manual exploitation to validate real-world security impact.</p>
+                </div>
+              </div>
+              <p class="muted-note">
+                We recommend periodic complementary assessments—such as source code reviews and
+                internal infrastructure testing—to continuously strengthen organizational resilience.
+                Reference definitions are provided in <a href="#appendix-b" class="inline-link">Appendix B</a>.
+              </p>
+            </div>
+          </div>
+
+          <footer class="sheet-footer">
+            <span class="footer-classification">Confidential</span>
+            <span class="footer-page">Page 05</span>
+            <span>© 2026 Vorombetech Solutions Pvt. Ltd.</span>
+          </footer>
+        </section>
+
+        <!-- =================================================================
+             PAGE 06 — 1.3 METHODOLOGY & APPROACH
+             ================================================================= -->
+        <section class="report-sheet" id="approach">
+          <div class="top-accent-rule" aria-hidden="true"></div>
+
+          <div>
+            <header class="sheet-header">
+              <div class="brand-lockup">
+                <svg width="24" height="24" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                  <path d="M9 19.5C6.2 19.5 4 21.7 4 24.4C4 27 6.1 29 8.7 29H12.2" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" />
+                  <path d="M27.3 29C29.9 29 32 26.9 32 24.2C32 21.6 29.9 19.5 27.3 19.5" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" />
+                  <path d="M11 10.5L18 26.5L25 10.5" stroke="#EA580C" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+                  <rect x="24.5" y="6" width="2.8" height="2.8" rx="0.5" fill="#EA580C" />
+                  <rect x="28.5" y="7.5" width="2.2" height="2.2" rx="0.4" fill="#FB923C" />
+                </svg>
+                <div class="brand-text"><span class="brand-main">VOROMBE</span><span class="brand-sub">TECH</span><div class="brand-tag">SOLUTIONS</div></div>
+              </div>
+              <div class="sheet-header-meta"><div class="sheet-header-client">ATP HR TECH PVT LTD</div><div>Security Assessment Report <span class="version-tag">v1.0</span></div></div>
+            </header>
+
+            <div class="section-heading">
+              <div class="section-kicker">Execution Lifecycle</div>
+              <h2><span class="section-num">1.3</span>Methodology &amp; Approach</h2>
+              <div class="heading-rule" aria-hidden="true"><div class="r-primary"></div><div class="r-secondary"></div></div>
+            </div>
+
+            <p class="prose mb-section">
+              Our assessment follows a structured nine-stage lifecycle divided across three
+              operational phases—combining automated discovery with deep manual verification of
+              authentication, authorization, and API business logic.
+            </p>
+
+            <div class="phase-block">
+              <div class="phase-head">
+                <h3>Discovery &amp; Reconnaissance</h3>
+                <span class="phase-tag">Phase 01</span>
+              </div>
+              <div class="grid-3">
+                <div class="surface-box"><div class="step-num">01</div><div class="step-title">Understand Scope</div><p class="step-desc">Confirm target domains, user roles, testing windows, and rules of engagement.</p></div>
+                <div class="surface-box"><div class="step-num">02</div><div class="step-title">Broad Scans</div><p class="step-desc">Enumerate exposed services, HTTP endpoints, frameworks, and configuration headers.</p></div>
+                <div class="surface-box"><div class="step-num">03</div><div class="step-title">Targeted Scans &amp; Manual Investigation</div><p class="step-desc">Inspect API parameters, authentication tokens, and multi-tenant authorization boundaries.</p></div>
+              </div>
+            </div>
+
+            <div class="phase-block">
+              <div class="phase-head">
+                <h3>Analysis &amp; Exploitation</h3>
+                <span class="phase-tag">Phase 02</span>
+              </div>
+              <div class="grid-3">
+                <div class="surface-box"><div class="step-num">04</div><div class="step-title">Identify Attack Surface</div><p class="step-desc">Map high-value business logic workflows, object identifiers, and sensitive data stores.</p></div>
+                <div class="surface-box"><div class="step-num">05</div><div class="step-title">Vulnerability Assessment</div><p class="step-desc">Validate automated findings against OWASP, WASC, and OSSTMM verification checklists.</p></div>
+                <div class="surface-box"><div class="step-num">06</div><div class="step-title">Exploit Vulnerabilities</div><p class="step-desc">Safely prove exploitability with controlled requests without disrupting live operations.</p></div>
+              </div>
+            </div>
+
+            <div class="phase-block">
+              <div class="phase-head">
+                <h3>Impact &amp; Remediation</h3>
+                <span class="phase-tag">Phase 03</span>
+              </div>
+              <div class="grid-3">
+                <div class="surface-box"><div class="step-num">07</div><div class="step-title">Identify Business Impact</div><p class="step-desc">Score each verified weakness using CVSS metrics and tenant-isolation exposure risk.</p></div>
+                <div class="surface-box"><div class="step-num">08</div><div class="step-title">Provide Detailed Recommendations</div><p class="step-desc">Deliver actionable code-level and architectural fixes prioritized by severity.</p></div>
+                <div class="surface-box"><div class="step-num">09</div><div class="step-title">Publish Report &amp; Conduct Debrief</div><p class="step-desc">Walk engineering and leadership teams through findings and retesting plans.</p></div>
+              </div>
+            </div>
+          </div>
+
+          <footer class="sheet-footer">
+            <span class="footer-classification">Confidential</span>
+            <span class="footer-page">Page 06</span>
+            <span>© 2026 Vorombetech Solutions Pvt. Ltd.</span>
+          </footer>
+        </section>
+
+        <!-- =================================================================
+             PAGE 07 — 1.4 STANDARDS & 1.5 SEVERITY RATING
+             ================================================================= -->
+        <section class="report-sheet" id="standards">
+          <div class="top-accent-rule" aria-hidden="true"></div>
+
+          <div>
+            <header class="sheet-header">
+              <div class="brand-lockup">
+                <svg width="24" height="24" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                  <path d="M9 19.5C6.2 19.5 4 21.7 4 24.4C4 27 6.1 29 8.7 29H12.2" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" />
+                  <path d="M27.3 29C29.9 29 32 26.9 32 24.2C32 21.6 29.9 19.5 27.3 19.5" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" />
+                  <path d="M11 10.5L18 26.5L25 10.5" stroke="#EA580C" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+                  <rect x="24.5" y="6" width="2.8" height="2.8" rx="0.5" fill="#EA580C" />
+                  <rect x="28.5" y="7.5" width="2.2" height="2.2" rx="0.4" fill="#FB923C" />
+                </svg>
+                <div class="brand-text"><span class="brand-main">VOROMBE</span><span class="brand-sub">TECH</span><div class="brand-tag">SOLUTIONS</div></div>
+              </div>
+              <div class="sheet-header-meta"><div class="sheet-header-client">ATP HR TECH PVT LTD</div><div>Security Assessment Report <span class="version-tag">v1.0</span></div></div>
+            </header>
+
+            <div class="section-heading">
+              <div class="section-kicker">Frameworks &amp; Scoring</div>
+              <h2><span class="section-num">1.4</span>Standards &amp; Severity Classification</h2>
+              <div class="heading-rule" aria-hidden="true"><div class="r-primary"></div><div class="r-secondary"></div></div>
+            </div>
+
+            <div class="mb-section">
+              <h3 class="sub-heading">Standards and Frameworks Followed</h3>
+              <p class="muted-note mb-sm">
+                Testing methodology and verification checklists adapt from globally recognized
+                application security standards:
+              </p>
+              <div class="framework-list">
+                <div class="framework-row">
+                  <span class="framework-abbr">OWASP</span>
+                  <div>
+                    <div class="framework-name">Open Web Application Security Project Framework</div>
+                    <div class="framework-focus">Web &amp; API Top 10 risk categories and ASVS controls</div>
+                  </div>
+                </div>
+                <div class="framework-row">
+                  <span class="framework-abbr">WASC</span>
+                  <div>
+                    <div class="framework-name">Web Application Security Consortium</div>
+                    <div class="framework-focus">Threat classification taxonomy for web vulnerabilities</div>
+                  </div>
+                </div>
+                <div class="framework-row">
+                  <span class="framework-abbr">OSSTMM</span>
+                  <div>
+                    <div class="framework-name">Open Source Security Testing Methodology Manual</div>
+                    <div class="framework-focus">Operational security testing rigor and repeatability</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <h3 class="sub-heading" id="severity-rating"><span class="sub-code">1.5</span>Severity Rating Scale (CVSS)</h3>
+              <p class="prose">
+                Vorombetech Solutions applies the Common Vulnerability Scoring System (CVSS) to rate
+                verified findings consistently across three metric groups:
+              </p>
+              <ul class="bullet-list">
+                <li><strong>Base Metrics:</strong> Intrinsic exploitability and technical impact characteristics of a vulnerability.</li>
+                <li><strong>Temporal Metrics:</strong> Factors that evolve over time, such as exploit maturity and patch availability.</li>
+                <li><strong>Environmental Metrics:</strong> Organization-specific deployment context and business criticality.</li>
+              </ul>
+
+              <table class="report-table">
+                <thead>
+                  <tr>
+                    <th>CVSS Severity Rating</th>
+                    <th class="num">CVSS Score Range</th>
+                    <th>Remediation SLA Guidance</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td><span class="sev-label sev-critical">Critical</span></td><td class="num">9.0 – 10.0</td><td>Immediate emergency fix</td></tr>
+                  <tr><td><span class="sev-label sev-high">High</span></td><td class="num">7.0 – 8.9</td><td>Urgent sprint remediation</td></tr>
+                  <tr><td><span class="sev-label sev-medium">Medium</span></td><td class="num">4.0 – 6.9</td><td>Planned release cycle</td></tr>
+                  <tr><td><span class="sev-label sev-low">Low</span></td><td class="num">0.1 – 3.9</td><td>Routine hardening window</td></tr>
+                  <tr><td><span class="sev-label sev-none">None</span></td><td class="num">0.0</td><td>Informational observation</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <footer class="sheet-footer">
+            <span class="footer-classification">Confidential</span>
+            <span class="footer-page">Page 07</span>
+            <span>© 2026 Vorombetech Solutions Pvt. Ltd.</span>
+          </footer>
+        </section>
+
+        <!-- =================================================================
+             PAGE 08 — 1.6 SUMMARY OF FINDINGS
+             ================================================================= -->
+        <section class="report-sheet" id="summary-of-findings">
+          <div class="top-accent-rule" aria-hidden="true"></div>
+
+          <div>
+            <header class="sheet-header">
+              <div class="brand-lockup">
+                <svg width="24" height="24" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                  <path d="M9 19.5C6.2 19.5 4 21.7 4 24.4C4 27 6.1 29 8.7 29H12.2" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" />
+                  <path d="M27.3 29C29.9 29 32 26.9 32 24.2C32 21.6 29.9 19.5 27.3 19.5" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" />
+                  <path d="M11 10.5L18 26.5L25 10.5" stroke="#EA580C" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+                  <rect x="24.5" y="6" width="2.8" height="2.8" rx="0.5" fill="#EA580C" />
+                  <rect x="28.5" y="7.5" width="2.2" height="2.2" rx="0.4" fill="#FB923C" />
+                </svg>
+                <div class="brand-text"><span class="brand-main">VOROMBE</span><span class="brand-sub">TECH</span><div class="brand-tag">SOLUTIONS</div></div>
+              </div>
+              <div class="sheet-header-meta"><div class="sheet-header-client">ATP HR TECH PVT LTD</div><div>Security Assessment Report <span class="version-tag">v1.0</span></div></div>
+            </header>
+
+            <div class="section-heading">
+              <div class="section-kicker">Vulnerability Register</div>
+              <h2><span class="section-num">1.6</span>Summary of Findings</h2>
+              <div class="heading-rule" aria-hidden="true"><div class="r-primary"></div><div class="r-secondary"></div></div>
+            </div>
+
+            <p class="muted-note mb-md">
+              A total of <strong style="color: #18181b;">9 vulnerabilities</strong> were identified
+              across the in-scope web applications and supporting API endpoints, ordered below from
+              highest to lowest risk severity.
+            </p>
+
+            <table class="report-table">
+              <thead>
+                <tr>
+                  <th style="width: 44px;">#</th>
+                  <th>Vulnerability Title</th>
+                  <th style="width: 96px;">OWASP</th>
+                  <th style="width: 96px;">Severity</th>
+                  <th class="num" style="width: 72px;">CVSS</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td style="font-family: var(--font-mono); color: var(--ink-subtle);">01</td>
+                  <td><div class="finding-title">Broken Access Control via Customer ID Manipulation Leading to Cross-Tenant Data Exposure (IDOR)</div><div class="finding-host">admin-atp-dev.at-people.com</div></td>
+                  <td style="font-family: var(--font-mono); font-size: 12px;">A01:2025</td>
+                  <td><span class="sev-label sev-critical">Critical</span></td>
+                  <td class="num" style="font-weight: 600; color: var(--ink);">9.1</td>
+                </tr>
+                <tr>
+                  <td style="font-family: var(--font-mono); color: var(--ink-subtle);">02</td>
+                  <td><div class="finding-title">Broken Access Control via Query ID Manipulation (IDOR)</div><div class="finding-host">admin-atp-dev.at-people.com</div></td>
+                  <td style="font-family: var(--font-mono); font-size: 12px;">A01:2025</td>
+                  <td><span class="sev-label sev-high">High</span></td>
+                  <td class="num" style="font-weight: 600; color: var(--ink);">8.2</td>
+                </tr>
+                <tr>
+                  <td style="font-family: var(--font-mono); color: var(--ink-subtle);">03</td>
+                  <td><div class="finding-title">Insecure Direct Object Reference (IDOR) via Path Parameter Leading to Cross-Tenant Data Exposure</div><div class="finding-host">reflect-admin-dev.at-people.com</div></td>
+                  <td style="font-family: var(--font-mono); font-size: 12px;">A01:2025</td>
+                  <td><span class="sev-label sev-high">High</span></td>
+                  <td class="num" style="font-weight: 600; color: var(--ink);">8.1</td>
+                </tr>
+                <tr>
+                  <td style="font-family: var(--font-mono); color: var(--ink-subtle);">04</td>
+                  <td><div class="finding-title">Sensitive Data Exposure via API</div><div class="finding-host">admin-atp-dev.at-people.com</div></td>
+                  <td style="font-family: var(--font-mono); font-size: 12px;">A04:2025</td>
+                  <td><span class="sev-label sev-high">High</span></td>
+                  <td class="num" style="font-weight: 600; color: var(--ink);">7.5</td>
+                </tr>
+                <tr>
+                  <td style="font-family: var(--font-mono); color: var(--ink-subtle);">05</td>
+                  <td><div class="finding-title">Arbitrary Input Accepted by API Endpoint</div><div class="finding-host">reflect-admin-dev.at-people.com</div></td>
+                  <td style="font-family: var(--font-mono); font-size: 12px;">A05:2025</td>
+                  <td><span class="sev-label sev-medium">Medium</span></td>
+                  <td class="num" style="font-weight: 600; color: var(--ink);">5.8</td>
+                </tr>
+                <tr>
+                  <td style="font-family: var(--font-mono); color: var(--ink-subtle);">06</td>
+                  <td><div class="finding-title">Insecure CORS Configuration</div><div class="finding-host">admin-atp-dev.at-people.com</div></td>
+                  <td style="font-family: var(--font-mono); font-size: 12px;">A02:2025</td>
+                  <td><span class="sev-label sev-medium">Medium</span></td>
+                  <td class="num" style="font-weight: 600; color: var(--ink);">5.3</td>
+                </tr>
+                <tr>
+                  <td style="font-family: var(--font-mono); color: var(--ink-subtle);">07</td>
+                  <td><div class="finding-title">Security Misconfiguration — Content Security Policy (CSP) Not Implemented</div><div class="finding-host">reflect-admin-dev.at-people.com</div></td>
+                  <td style="font-family: var(--font-mono); font-size: 12px;">A02:2025</td>
+                  <td><span class="sev-label sev-low">Low</span></td>
+                  <td class="num" style="font-weight: 600; color: var(--ink);">3.7</td>
+                </tr>
+                <tr>
+                  <td style="font-family: var(--font-mono); color: var(--ink-subtle);">08</td>
+                  <td><div class="finding-title">Security Misconfiguration — DNSSEC Not Implemented</div><div class="finding-host">at-people.com</div></td>
+                  <td style="font-family: var(--font-mono); font-size: 12px;">A02:2025</td>
+                  <td><span class="sev-label sev-low">Low</span></td>
+                  <td class="num" style="font-weight: 600; color: var(--ink);">3.1</td>
+                </tr>
+                <tr>
+                  <td style="font-family: var(--font-mono); color: var(--ink-subtle);">09</td>
+                  <td><div class="finding-title">Source Code Disclosure</div><div class="finding-host">reflect-admin-dev.at-people.com</div></td>
+                  <td style="font-family: var(--font-mono); font-size: 12px;">A02:2025</td>
+                  <td><span class="sev-label sev-low">Low</span></td>
+                  <td class="num" style="font-weight: 600; color: var(--ink);">2.6</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <footer class="sheet-footer">
+            <span class="footer-classification">Confidential</span>
+            <span class="footer-page">Page 08</span>
+            <span>© 2026 Vorombetech Solutions Pvt. Ltd.</span>
+          </footer>
+        </section>
+
+        <!-- =================================================================
+             PAGE 09 — 1.7 TABULAR SUMMARY & 1.8 GRAPHICAL SUMMARY
+             ================================================================= -->
+        <section class="report-sheet" id="graphical-summary">
+          <div class="top-accent-rule" aria-hidden="true"></div>
+
+          <div>
+            <header class="sheet-header">
+              <div class="brand-lockup">
+                <svg width="24" height="24" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                  <path d="M9 19.5C6.2 19.5 4 21.7 4 24.4C4 27 6.1 29 8.7 29H12.2" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" />
+                  <path d="M27.3 29C29.9 29 32 26.9 32 24.2C32 21.6 29.9 19.5 27.3 19.5" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" />
+                  <path d="M11 10.5L18 26.5L25 10.5" stroke="#EA580C" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+                  <rect x="24.5" y="6" width="2.8" height="2.8" rx="0.5" fill="#EA580C" />
+                  <rect x="28.5" y="7.5" width="2.2" height="2.2" rx="0.4" fill="#FB923C" />
+                </svg>
+                <div class="brand-text"><span class="brand-main">VOROMBE</span><span class="brand-sub">TECH</span><div class="brand-tag">SOLUTIONS</div></div>
+              </div>
+              <div class="sheet-header-meta"><div class="sheet-header-client">ATP HR TECH PVT LTD</div><div>Security Assessment Report <span class="version-tag">v1.0</span></div></div>
+            </header>
+
+            <div class="section-heading">
+              <div class="section-kicker">Risk Distribution Overview</div>
+              <h2><span class="section-num">1.7</span>Tabular &amp; Graphical Summary</h2>
+              <div class="heading-rule" aria-hidden="true"><div class="r-primary"></div><div class="r-secondary"></div></div>
+            </div>
+
+            <!-- Chart 1: Donut Chart -->
+            <div class="mb-section">
+              <h3 class="sub-heading"><span class="sub-code">1.7</span>Severity Distribution — Donut Chart</h3>
+              <div class="editorial-chart-box">
+                <div class="editorial-chart-head">
+                  <span class="editorial-chart-title">Vulnerability Share by Severity</span>
+                  <span class="editorial-chart-tag">Total Verified Findings: 09 (100%)</span>
+                </div>
+
+                <div class="donut-hero-layout">
+                  <div class="donut-wrap-lg">
+                    <svg class="donut-svg" viewBox="0 0 180 180" role="img" aria-label="Donut chart of 9 vulnerabilities: 1 Critical, 3 High, 2 Medium, 3 Low">
+                      <circle cx="90" cy="90" r="54" fill="none" stroke="#E7E5E4" stroke-width="1" />
+                      <circle cx="90" cy="90" r="72" fill="none" stroke="#F1EFEC" stroke-width="18" />
+                      <circle cx="90" cy="90" r="72" fill="none" stroke="#DC2626" stroke-width="18" stroke-dasharray="46.27 406.12" stroke-dashoffset="0" />
+                      <circle cx="90" cy="90" r="72" fill="none" stroke="#EA580C" stroke-width="18" stroke-dasharray="146.80 305.59" stroke-dashoffset="-50.27" />
+                      <circle cx="90" cy="90" r="72" fill="none" stroke="#D97706" stroke-width="18" stroke-dasharray="96.53 355.86" stroke-dashoffset="-201.07" />
+                      <circle cx="90" cy="90" r="72" fill="none" stroke="#2563EB" stroke-width="18" stroke-dasharray="146.80 305.59" stroke-dashoffset="-301.60" />
+                    </svg>
+                    <div class="donut-center">
+                      <span class="donut-total">09</span>
+                      <span class="donut-caption">Findings</span>
+                    </div>
+                  </div>
+
+                  <div class="donut-clean-legend">
+                    <div class="donut-clean-row">
+                      <span class="donut-clean-left"><span class="severity-swatch bg-critical"></span>Critical</span>
+                      <span class="donut-clean-cvss">CVSS 9.0 – 10.0</span>
+                      <span class="donut-clean-right"><strong>1</strong> <span>(11.1%)</span></span>
+                    </div>
+                    <div class="donut-clean-row">
+                      <span class="donut-clean-left"><span class="severity-swatch bg-high"></span>High</span>
+                      <span class="donut-clean-cvss">CVSS 7.0 – 8.9</span>
+                      <span class="donut-clean-right"><strong>3</strong> <span>(33.3%)</span></span>
+                    </div>
+                    <div class="donut-clean-row">
+                      <span class="donut-clean-left"><span class="severity-swatch bg-medium"></span>Medium</span>
+                      <span class="donut-clean-cvss">CVSS 4.0 – 6.9</span>
+                      <span class="donut-clean-right"><strong>2</strong> <span>(22.2%)</span></span>
+                    </div>
+                    <div class="donut-clean-row">
+                      <span class="donut-clean-left"><span class="severity-swatch bg-low"></span>Low</span>
+                      <span class="donut-clean-cvss">CVSS 0.1 – 3.9</span>
+                      <span class="donut-clean-right"><strong>3</strong> <span>(33.4%)</span></span>
+                    </div>
+                    <div class="donut-clean-row">
+                      <span class="donut-clean-left"><span class="severity-swatch bg-none"></span>None</span>
+                      <span class="donut-clean-cvss">CVSS 0.0</span>
+                      <span class="donut-clean-right"><strong>0</strong> <span>(0.0%)</span></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Chart 2: Simple 5-Tier Vulnerability Volume Bar Chart -->
+            <div>
+              <h3 class="sub-heading"><span class="sub-code">1.8</span>Vulnerability Volume — Bar Chart</h3>
+              <div class="editorial-chart-box">
+                <div class="editorial-chart-head">
+                  <span class="editorial-chart-title">Findings Count by Severity Rating</span>
+                  <span class="editorial-chart-tag">Scale 0–4 · Peak CVSS 9.1</span>
+                </div>
+
+                <svg class="svg-bar-chart" viewBox="0 0 680 268" role="img" aria-label="Bar chart of 9 vulnerabilities: Critical 1, High 3, Medium 2, Low 3, None 0">
+                  <!-- Subtle Vertical Slot Tracks -->
+                  <rect x="84" y="32" width="56" height="192" rx="4" fill="#F8F7F5" />
+                  <rect x="205" y="32" width="56" height="192" rx="4" fill="#F8F7F5" />
+                  <rect x="326" y="32" width="56" height="192" rx="4" fill="#F8F7F5" />
+                  <rect x="447" y="32" width="56" height="192" rx="4" fill="#F8F7F5" />
+                  <rect x="568" y="32" width="56" height="192" rx="4" fill="#F8F7F5" />
+
+                  <!-- Horizontal Gridlines (Scale 0 to 4) -->
+                  <line x1="52" y1="32" x2="656" y2="32" stroke="#E7E5E4" stroke-dasharray="4 4" stroke-width="1" />
+                  <line x1="52" y1="80" x2="656" y2="80" stroke="#E7E5E4" stroke-dasharray="4 4" stroke-width="1" />
+                  <line x1="52" y1="128" x2="656" y2="128" stroke="#E7E5E4" stroke-dasharray="4 4" stroke-width="1" />
+                  <line x1="52" y1="176" x2="656" y2="176" stroke="#E7E5E4" stroke-dasharray="4 4" stroke-width="1" />
+                  <line x1="52" y1="224" x2="656" y2="224" stroke="#18181B" stroke-width="1.5" />
+
+                  <!-- Y-Axis Labels -->
+                  <text x="40" y="32" text-anchor="end" dominant-baseline="middle" fill="#A1A1AA" font-family="JetBrains Mono, monospace" font-size="11.5">4</text>
+                  <text x="40" y="80" text-anchor="end" dominant-baseline="middle" fill="#A1A1AA" font-family="JetBrains Mono, monospace" font-size="11.5">3</text>
+                  <text x="40" y="128" text-anchor="end" dominant-baseline="middle" fill="#A1A1AA" font-family="JetBrains Mono, monospace" font-size="11.5">2</text>
+                  <text x="40" y="176" text-anchor="end" dominant-baseline="middle" fill="#A1A1AA" font-family="JetBrains Mono, monospace" font-size="11.5">1</text>
+                  <text x="40" y="224" text-anchor="end" dominant-baseline="middle" fill="#A1A1AA" font-family="JetBrains Mono, monospace" font-size="11.5">0</text>
+
+                  <!-- Critical: 1 -->
+                  <rect x="84" y="176" width="56" height="48" rx="4" fill="#DC2626" />
+                  <text x="112" y="164" text-anchor="middle" fill="#18181B" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">1 (11.1%)</text>
+                  <text x="112" y="244" text-anchor="middle" fill="#18181B" font-family="Outfit, sans-serif" font-size="12.5" font-weight="700">Critical</text>
+                  <text x="112" y="260" text-anchor="middle" fill="#71717A" font-family="JetBrains Mono, monospace" font-size="10">CVSS 9.0–10.0</text>
+
+                  <!-- High: 3 -->
+                  <rect x="205" y="80" width="56" height="144" rx="4" fill="#EA580C" />
+                  <text x="233" y="68" text-anchor="middle" fill="#18181B" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">3 (33.3%)</text>
+                  <text x="233" y="244" text-anchor="middle" fill="#18181B" font-family="Outfit, sans-serif" font-size="12.5" font-weight="700">High</text>
+                  <text x="233" y="260" text-anchor="middle" fill="#71717A" font-family="JetBrains Mono, monospace" font-size="10">CVSS 7.0–8.9</text>
+
+                  <!-- Medium: 2 -->
+                  <rect x="326" y="128" width="56" height="96" rx="4" fill="#D97706" />
+                  <text x="354" y="116" text-anchor="middle" fill="#18181B" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">2 (22.2%)</text>
+                  <text x="354" y="244" text-anchor="middle" fill="#18181B" font-family="Outfit, sans-serif" font-size="12.5" font-weight="700">Medium</text>
+                  <text x="354" y="260" text-anchor="middle" fill="#71717A" font-family="JetBrains Mono, monospace" font-size="10">CVSS 4.0–6.9</text>
+
+                  <!-- Low: 3 -->
+                  <rect x="447" y="80" width="56" height="144" rx="4" fill="#2563EB" />
+                  <text x="475" y="68" text-anchor="middle" fill="#18181B" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">3 (33.4%)</text>
+                  <text x="475" y="244" text-anchor="middle" fill="#18181B" font-family="Outfit, sans-serif" font-size="12.5" font-weight="700">Low</text>
+                  <text x="475" y="260" text-anchor="middle" fill="#71717A" font-family="JetBrains Mono, monospace" font-size="10">CVSS 0.1–3.9</text>
+
+                  <!-- None: 0 -->
+                  <rect x="568" y="222" width="56" height="2" rx="1" fill="#94A3B8" />
+                  <text x="596" y="210" text-anchor="middle" fill="#A1A1AA" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">0 (0.0%)</text>
+                  <text x="596" y="244" text-anchor="middle" fill="#71717A" font-family="Outfit, sans-serif" font-size="12.5" font-weight="700">None</text>
+                  <text x="596" y="260" text-anchor="middle" fill="#A1A1AA" font-family="JetBrains Mono, monospace" font-size="10">CVSS 0.0</text>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <footer class="sheet-footer">
+            <span class="footer-classification">Confidential</span>
+            <span class="footer-page">Page 09</span>
+            <span>© 2026 Vorombetech Solutions Pvt. Ltd.</span>
+          </footer>
+        </section>
+
+        <!-- =================================================================
+             PAGE 10 — 02. TECHNICAL REPORT (FINDING 2.1 ANALYSIS & POC)
+             ================================================================= -->
+        <section class="report-sheet" id="technical-report">
+          <div class="top-accent-rule" aria-hidden="true"></div>
+
+          <div>
+            <header class="sheet-header">
+              <div class="brand-lockup">
+                <svg width="24" height="24" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                  <path d="M9 19.5C6.2 19.5 4 21.7 4 24.4C4 27 6.1 29 8.7 29H12.2" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" />
+                  <path d="M27.3 29C29.9 29 32 26.9 32 24.2C32 21.6 29.9 19.5 27.3 19.5" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" />
+                  <path d="M11 10.5L18 26.5L25 10.5" stroke="#EA580C" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+                  <rect x="24.5" y="6" width="2.8" height="2.8" rx="0.5" fill="#EA580C" />
+                  <rect x="28.5" y="7.5" width="2.2" height="2.2" rx="0.4" fill="#FB923C" />
+                </svg>
+                <div class="brand-text"><span class="brand-main">VOROMBE</span><span class="brand-sub">TECH</span><div class="brand-tag">SOLUTIONS</div></div>
+              </div>
+              <div class="sheet-header-meta"><div class="sheet-header-client">ATP HR TECH PVT LTD</div><div>Security Assessment Report <span class="version-tag">v1.0</span></div></div>
+            </header>
+
+            <div class="section-heading">
+              <div class="section-kicker">Detailed Vulnerability Analysis</div>
+              <h2><span class="section-num">02</span>Technical Report</h2>
+              <div class="heading-rule" aria-hidden="true"><div class="r-primary"></div><div class="r-secondary"></div></div>
+            </div>
+
+            <div id="finding-2-1">
+              <h3 class="finding-heading">
+                <span class="section-num" style="margin-right: 8px;">2.1</span>
+                Broken Access Control via Customer ID Manipulation Leading to Cross-Tenant Data Exposure (IDOR)
+              </h3>
+
+              <div class="finding-meta-strip">
+                <div class="finding-meta-cell">
+                  <div class="meta-micro">Affected Application / API</div>
+                  <div class="finding-meta-val label-orange-deep">https://admin-atp-dev.at-people.com</div>
+                </div>
+                <div class="finding-meta-cell critical-tint">
+                  <div class="meta-micro sev-critical">CVSS Severity Rating</div>
+                  <div class="finding-meta-val sev-critical" style="font-weight: 700;">CRITICAL · 9.1</div>
+                </div>
+                <div class="finding-meta-cell">
+                  <div class="meta-micro">Classification</div>
+                  <div class="finding-meta-val">OWASP A01 · CWE-639</div>
+                </div>
+              </div>
+
+              <div class="mb-md">
+                <h3 class="sub-heading">Technical Analysis</h3>
+                <p class="prose">
+                  The application does not enforce strict server-side authorization validation on the
+                  <code class="inline-code">customerId</code> parameter within authenticated API
+                  requests. During testing, modifying the <code class="inline-code">customerId</code>
+                  value in an authenticated request body resulted in HTTP 200 responses returning
+                  records belonging to unrelated client tenants. This confirms that the backend
+                  relies on client-supplied input to establish tenant scope instead of enforcing
+                  tenant ownership directly from the verified session or signed JWT claims.
+                </p>
+              </div>
+
+              <div>
+                <h3 class="sub-heading">Proof of Concept (HTTP Evidence)</h3>
+                <div class="poc-grid">
+                  <div class="poc-pane">
+                    <div class="poc-pane-head">
+                      <span>Manipulated Request</span>
+                      <span class="poc-orange">HTTP/2 POST</span>
+                    </div>
+                    <div class="poc-code">
+                      <div><span class="poc-orange">POST</span> /api/v1/dashboard/summary <span class="poc-dim">HTTP/2</span></div>
+                      <div><span class="poc-amber">Host:</span> admin-atp-dev.at-people.com</div>
+                      <div><span class="poc-amber">Origin:</span> https://reflect-admin-dev.at-people.com</div>
+                      <div><span class="poc-amber">Authorization:</span> Bearer &lt;Tenant_A_JWT&gt;</div>
+                      <div><span class="poc-amber">Content-Type:</span> application/json</div>
+                      <div style="margin-top: 8px;">{</div>
+                      <div class="poc-highlight">&nbsp;&nbsp;"customerId": 1, /* Modified ID */</div>
+                      <div>&nbsp;&nbsp;"filterType": "Active",</div>
+                      <div>&nbsp;&nbsp;"userType": "Active"</div>
+                      <div>}</div>
+                    </div>
+                  </div>
+
+                  <div class="poc-pane">
+                    <div class="poc-pane-head">
+                      <span>Cross-Tenant Response</span>
+                      <span class="poc-red">200 OK · Unauthorized</span>
+                    </div>
+                    <div class="poc-code">
+                      <div><span class="poc-dim">HTTP/2</span> <span class="poc-red">200 OK</span></div>
+                      <div><span class="poc-amber">Content-Type:</span> application/json</div>
+                      <div><span class="poc-amber">Access-Control-Allow-Origin:</span> <span class="poc-orange">*</span></div>
+                      <div style="margin-top: 8px;">{</div>
+                      <div>&nbsp;&nbsp;"status": 1,</div>
+                      <div>&nbsp;&nbsp;"data": {</div>
+                      <div class="poc-highlight">&nbsp;&nbsp;&nbsp;&nbsp;"totalUsers": "137",</div>
+                      <div class="poc-highlight">&nbsp;&nbsp;&nbsp;&nbsp;"nonInstalledUsers": "137",</div>
+                      <div>&nbsp;&nbsp;&nbsp;&nbsp;"installedUsers": "0",</div>
+                      <div>&nbsp;&nbsp;&nbsp;&nbsp;"usersRespondedToday": "0"</div>
+                      <div>&nbsp;&nbsp;}</div>
+                      <div>}</div>
+                    </div>
+                  </div>
+                </div>
+                <p class="figure-caption">
+                  Figure 1 — Modifying the <code>customerId</code> parameter in an authenticated API
+                  request returns another tenant’s operational metrics without authorization rejection.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <footer class="sheet-footer">
+            <span class="footer-classification">Confidential</span>
+            <span class="footer-page">Page 10</span>
+            <span>© 2026 Vorombetech Solutions Pvt. Ltd.</span>
+          </footer>
+        </section>
+
+        <!-- =================================================================
+             PAGE 11 — FINDING 2.1 IMPACT & REMEDIATION + REMAINING INDEX
+             ================================================================= -->
+        <section class="report-sheet" id="remaining-findings">
+          <div class="top-accent-rule" aria-hidden="true"></div>
+
+          <div>
+            <header class="sheet-header">
+              <div class="brand-lockup">
+                <svg width="24" height="24" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                  <path d="M9 19.5C6.2 19.5 4 21.7 4 24.4C4 27 6.1 29 8.7 29H12.2" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" />
+                  <path d="M27.3 29C29.9 29 32 26.9 32 24.2C32 21.6 29.9 19.5 27.3 19.5" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" />
+                  <path d="M11 10.5L18 26.5L25 10.5" stroke="#EA580C" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+                  <rect x="24.5" y="6" width="2.8" height="2.8" rx="0.5" fill="#EA580C" />
+                  <rect x="28.5" y="7.5" width="2.2" height="2.2" rx="0.4" fill="#FB923C" />
+                </svg>
+                <div class="brand-text"><span class="brand-main">VOROMBE</span><span class="brand-sub">TECH</span><div class="brand-tag">SOLUTIONS</div></div>
+              </div>
+              <div class="sheet-header-meta"><div class="sheet-header-client">ATP HR TECH PVT LTD</div><div>Security Assessment Report <span class="version-tag">v1.0</span></div></div>
+            </header>
+
+            <div class="section-kicker mb-sm">Continued · Finding 2.1 — Broken Access Control (IDOR)</div>
+
+            <div class="mb-md">
+              <h3 class="impact-heading">Security &amp; Business Impact</h3>
+              <p class="prose">
+                Improper authorization validation on the <code class="inline-code">customerId</code>
+                parameter enables authenticated users to access records belonging to other tenants,
+                breaking multi-tenant isolation controls. Exploited at scale, this flaw can result in
+                unauthorized cross-tenant data harvesting, customer enumeration, regulatory
+                non-compliance, and significant reputational and contractual liability.
+              </p>
+            </div>
+
+            <div class="mb-md">
+              <h3 class="remedy-heading">Recommended Remediation</h3>
+              <p class="prose">
+                Enforce strict server-side authorization by deriving <code class="inline-code">customerId</code>
+                exclusively from the authenticated server session or verified JWT claims rather than
+                trusting client-supplied payload fields. Implement centralized object-level access
+                control middleware that scopes all database queries to the authenticated tenant and
+                returns <code class="inline-code">HTTP 403 Forbidden</code> on any ownership mismatch.
+              </p>
+            </div>
+
+            <div class="ref-strip">
+              <strong>Reference Endpoint</strong>
+              <span class="label-orange-deep" style="font-family: var(--font-mono); font-weight: 600;">https://admin-atp-dev.at-people.com</span>
+            </div>
+
+            <div class="remaining-block">
+              <h3 style="font-size: 16px; font-weight: 700; margin-bottom: 4px;">
+                Additional Findings Tracked in Scope (2.2 – 2.9)
+              </h3>
+              <p class="muted-note mb-sm" style="font-size: 12px;">
+                All remaining verified findings follow the same structured Evidence, Impact, and
+                Remediation workflow below.
+              </p>
+
+              <div class="remaining-list">
+                <div class="remaining-row"><span class="sub-code">2.2</span><span>Broken Access Control via Query ID Manipulation (IDOR)</span><span class="sev-label sev-high">High</span><span class="num" style="font-family: var(--font-mono); font-weight: 600;">8.2</span></div>
+                <div class="remaining-row"><span class="sub-code">2.3</span><span>Insecure Direct Object Reference (IDOR) via Path Parameter Leading to Cross-Tenant Data Exposure</span><span class="sev-label sev-high">High</span><span class="num" style="font-family: var(--font-mono); font-weight: 600;">8.1</span></div>
+                <div class="remaining-row"><span class="sub-code">2.4</span><span>Sensitive Data Exposure via API</span><span class="sev-label sev-high">High</span><span class="num" style="font-family: var(--font-mono); font-weight: 600;">7.5</span></div>
+                <div class="remaining-row"><span class="sub-code">2.5</span><span>Arbitrary Input Accepted by API Endpoint</span><span class="sev-label sev-medium">Medium</span><span class="num" style="font-family: var(--font-mono); font-weight: 600;">5.8</span></div>
+                <div class="remaining-row"><span class="sub-code">2.6</span><span>Insecure CORS Configuration</span><span class="sev-label sev-medium">Medium</span><span class="num" style="font-family: var(--font-mono); font-weight: 600;">5.3</span></div>
+                <div class="remaining-row"><span class="sub-code">2.7</span><span>Security Misconfiguration — Content Security Policy (CSP) Not Implemented</span><span class="sev-label sev-low">Low</span><span class="num" style="font-family: var(--font-mono); font-weight: 600;">3.7</span></div>
+                <div class="remaining-row"><span class="sub-code">2.8</span><span>Security Misconfiguration — DNSSEC Not Implemented</span><span class="sev-label sev-low">Low</span><span class="num" style="font-family: var(--font-mono); font-weight: 600;">3.1</span></div>
+                <div class="remaining-row"><span class="sub-code">2.9</span><span>Source Code Disclosure</span><span class="sev-label sev-low">Low</span><span class="num" style="font-family: var(--font-mono); font-weight: 600;">2.6</span></div>
+              </div>
+            </div>
+          </div>
+
+          <footer class="sheet-footer">
+            <span class="footer-classification">Confidential</span>
+            <span class="footer-page">Page 11</span>
+            <span>© 2026 Vorombetech Solutions Pvt. Ltd.</span>
+          </footer>
+        </section>
+
+        <!-- =================================================================
+             PAGE 12 — 03. APPENDIX A: OWASP TOP TEN 2025
+             ================================================================= -->
+        <section class="report-sheet" id="appendix-a">
+          <div class="top-accent-rule" aria-hidden="true"></div>
+
+          <div>
+            <header class="sheet-header">
+              <div class="brand-lockup">
+                <svg width="24" height="24" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                  <path d="M9 19.5C6.2 19.5 4 21.7 4 24.4C4 27 6.1 29 8.7 29H12.2" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" />
+                  <path d="M27.3 29C29.9 29 32 26.9 32 24.2C32 21.6 29.9 19.5 27.3 19.5" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" />
+                  <path d="M11 10.5L18 26.5L25 10.5" stroke="#EA580C" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+                  <rect x="24.5" y="6" width="2.8" height="2.8" rx="0.5" fill="#EA580C" />
+                  <rect x="28.5" y="7.5" width="2.2" height="2.2" rx="0.4" fill="#FB923C" />
+                </svg>
+                <div class="brand-text"><span class="brand-main">VOROMBE</span><span class="brand-sub">TECH</span><div class="brand-tag">SOLUTIONS</div></div>
+              </div>
+              <div class="sheet-header-meta"><div class="sheet-header-client">ATP HR TECH PVT LTD</div><div>Security Assessment Report <span class="version-tag">v1.0</span></div></div>
+            </header>
+
+            <div class="section-heading">
+              <div class="section-kicker">Industry Standard Reference</div>
+              <h2><span class="section-num">03</span>Appendix A: OWASP Top Ten 2025</h2>
+              <div class="heading-rule" aria-hidden="true"><div class="r-primary"></div><div class="r-secondary"></div></div>
+            </div>
+
+            <div class="owasp-grid">
+              <div class="owasp-card"><div class="owasp-head"><span class="owasp-code">A01:2025</span><h3>Broken Access Control</h3></div><p>Access control enforces policy such that users cannot act outside intended permissions. Failures lead to unauthorized disclosure, modification, or cross-tenant data access via manipulated identifiers (IDOR).</p></div>
+              <div class="owasp-card"><div class="owasp-head"><span class="owasp-code">A02:2025</span><h3>Security Misconfiguration</h3></div><p>Applications frequently ship with missing security headers, permissive CORS rules, default credentials, or unnecessary enabled features. Notable CWEs include CWE-16 and CWE-611.</p></div>
+              <div class="owasp-card"><div class="owasp-head"><span class="owasp-code">A03:2025</span><h3>Software Supply Chain Failures</h3></div><p>Encompasses the software build, third-party dependency, and distribution pipeline. Relevant CWEs include CWE-477, CWE-1104, and CWE-1395.</p></div>
+              <div class="owasp-card"><div class="owasp-head"><span class="owasp-code">A04:2025</span><h3>Cryptographic Failures</h3></div><p>Failures related to missing encryption, weak algorithms, improper key management, or sensitive data exposure in transit and at rest (CWE-327, CWE-331, CWE-338).</p></div>
+              <div class="owasp-card"><div class="owasp-head"><span class="owasp-code">A05:2025</span><h3>Injection</h3></div><p>Occurs when untrusted user-supplied data is sent to an interpreter as part of a command or query without proper validation or parameterization, including SQLi and XSS (CWE-79).</p></div>
+              <div class="owasp-card"><div class="owasp-head"><span class="owasp-code">A06:2025</span><h3>Insecure Design</h3></div><p>Addresses risks rooted in missing threat modeling and architectural control flaws rather than localized bugs, emphasizing strict trust boundaries (CWE-501).</p></div>
+              <div class="owasp-card"><div class="owasp-head"><span class="owasp-code">A07:2025</span><h3>Authentication Failures</h3></div><p>Weaknesses in confirming user identity, session management, token validation, and credential storage that enable account takeover or session hijacking.</p></div>
+              <div class="owasp-card"><div class="owasp-head"><span class="owasp-code">A08:2025</span><h3>Software and Data Integrity Failures</h3></div><p>Code and infrastructure that fail to protect against integrity violations such as unsigned software updates, untrusted CI/CD pipelines, and insecure deserialization (CWE-502).</p></div>
+              <div class="owasp-card"><div class="owasp-head"><span class="owasp-code">A09:2025</span><h3>Security Logging &amp; Alerting Failures</h3></div><p>Insufficient logging, monitoring, and real-time alerting hinder breach detection, incident response, and forensic investigation (CWE-117, CWE-532, CWE-778).</p></div>
+              <div class="owasp-card"><div class="owasp-head"><span class="owasp-code">A10:2025</span><h3>Mishandling of Exceptional Conditions</h3></div><p>Focuses on improper error handling, fail-open logic, verbose error disclosures (CWE-209), null pointer dereferences (CWE-476), and failing insecurely (CWE-636).</p></div>
+            </div>
+          </div>
+
+          <footer class="sheet-footer">
+            <span class="footer-classification">Confidential</span>
+            <span class="footer-page">Page 12</span>
+            <span>© 2026 Vorombetech Solutions Pvt. Ltd.</span>
+          </footer>
+        </section>
+
+        <!-- =================================================================
+             PAGE 13 — 04. APPENDIX B: TYPES OF ASSESSMENTS
+             ================================================================= -->
+        <section class="report-sheet" id="appendix-b">
+          <div class="top-accent-rule" aria-hidden="true"></div>
+
+          <div>
+            <header class="sheet-header">
+              <div class="brand-lockup">
+                <svg width="24" height="24" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                  <path d="M9 19.5C6.2 19.5 4 21.7 4 24.4C4 27 6.1 29 8.7 29H12.2" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" />
+                  <path d="M27.3 29C29.9 29 32 26.9 32 24.2C32 21.6 29.9 19.5 27.3 19.5" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" />
+                  <path d="M11 10.5L18 26.5L25 10.5" stroke="#EA580C" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+                  <rect x="24.5" y="6" width="2.8" height="2.8" rx="0.5" fill="#EA580C" />
+                  <rect x="28.5" y="7.5" width="2.2" height="2.2" rx="0.4" fill="#FB923C" />
+                </svg>
+                <div class="brand-text"><span class="brand-main">VOROMBE</span><span class="brand-sub">TECH</span><div class="brand-tag">SOLUTIONS</div></div>
+              </div>
+              <div class="sheet-header-meta"><div class="sheet-header-client">ATP HR TECH PVT LTD</div><div>Security Assessment Report <span class="version-tag">v1.0</span></div></div>
+            </header>
+
+            <div class="section-heading">
+              <div class="section-kicker">Engagement Reference Guide</div>
+              <h2><span class="section-num">04</span>Appendix B: Types of Assessments</h2>
+              <div class="heading-rule" aria-hidden="true"><div class="r-primary"></div><div class="r-secondary"></div></div>
+            </div>
+
+            <table class="report-table" style="font-size: 12px;">
+              <thead>
+                <tr>
+                  <th style="width: 190px;">Testing Approach</th>
+                  <th>Description &amp; Scope</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td style="font-family: var(--font-display); font-weight: 600; color: var(--ink);">Red Team Assessments</td><td>Simulates a real-world adversary across an organization over a time-bound window, testing technical defenses, detection capability, and incident response.</td></tr>
+                <tr><td style="font-family: var(--font-display); font-weight: 600; color: var(--ink);">Bug Bounties</td><td>A scoped, duration-limited private or public program where security researchers are compensated strictly for verified, reproducible vulnerability findings.</td></tr>
+                <tr><td style="font-family: var(--font-display); font-weight: 600; color: var(--ink);">Black Box Approach</td><td>Conducted with only external target URLs—covering technology enumeration, attack surface mapping, input validation testing, and OWASP Top 10 checks.</td></tr>
+                <tr><td style="font-family: var(--font-display); font-weight: 600; color: var(--ink);">Gray Box Approach</td><td>Combines external probing with least-privilege authenticated test accounts to evaluate session controls, tenant isolation, privilege escalation, and business logic.</td></tr>
+                <tr><td style="font-family: var(--font-display); font-weight: 600; color: var(--ink);">Business Risk-Based Approach</td><td>Prioritizes test cases directly against the organization’s business threat model so remediation targets vulnerabilities with the highest operational impact.</td></tr>
+                <tr><td style="font-family: var(--font-display); font-weight: 600; color: var(--ink);">Source Code Review</td><td>Examines application source code early in the SDLC to identify dataflow flaws, injection sinks, insecure deserialization, and credential leaks before release.</td></tr>
+                <tr><td style="font-family: var(--font-display); font-weight: 600; color: var(--ink);">Internal Penetration Testing</td><td>Evaluates security controls from inside the corporate network to measure lateral movement risk, internal API exposure, and directory hardening.</td></tr>
+                <tr><td style="font-family: var(--font-display); font-weight: 600; color: var(--ink);">Vulnerability Assessment</td><td>Systematic automated and manual identification, classification, and prioritization of known configuration weaknesses and software flaws across target assets.</td></tr>
+                <tr><td style="font-family: var(--font-display); font-weight: 600; color: var(--ink);">Wireless Security Testing</td><td>Audits organizational Wi-Fi encryption, rogue access points, and guest-to-corporate network segmentation to prevent unauthorized wireless intrusion.</td></tr>
+                <tr><td style="font-family: var(--font-display); font-weight: 600; color: var(--ink);">Social Engineering</td><td>Evaluates human and procedural resilience against phishing, pretexting, and credential-harvesting campaigns targeting employees and contractors.</td></tr>
+                <tr><td style="font-family: var(--font-display); font-weight: 600; color: var(--ink);">Stress &amp; Resilience Testing</td><td>Measures web application stability, rate-limiting controls, and graceful degradation under sudden traffic spikes or Denial of Service conditions.</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <footer class="sheet-footer">
+            <span class="footer-classification">Confidential</span>
+            <span class="footer-page">Page 13</span>
+            <span>© 2026 Vorombetech Solutions Pvt. Ltd.</span>
+          </footer>
+        </section>
+
+        <!-- =================================================================
+             PAGE 14 — 05. APPENDIX C: SEVERITY RATING DETAILS
+             ================================================================= -->
+        <section class="report-sheet" id="appendix-c">
+          <div class="top-accent-rule" aria-hidden="true"></div>
+
+          <div>
+            <header class="sheet-header">
+              <div class="brand-lockup">
+                <svg width="24" height="24" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                  <path d="M9 19.5C6.2 19.5 4 21.7 4 24.4C4 27 6.1 29 8.7 29H12.2" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" />
+                  <path d="M27.3 29C29.9 29 32 26.9 32 24.2C32 21.6 29.9 19.5 27.3 19.5" stroke="#18181B" stroke-width="2.2" stroke-linecap="round" />
+                  <path d="M11 10.5L18 26.5L25 10.5" stroke="#EA580C" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+                  <rect x="24.5" y="6" width="2.8" height="2.8" rx="0.5" fill="#EA580C" />
+                  <rect x="28.5" y="7.5" width="2.2" height="2.2" rx="0.4" fill="#FB923C" />
+                </svg>
+                <div class="brand-text"><span class="brand-main">VOROMBE</span><span class="brand-sub">TECH</span><div class="brand-tag">SOLUTIONS</div></div>
+              </div>
+              <div class="sheet-header-meta"><div class="sheet-header-client">ATP HR TECH PVT LTD</div><div>Security Assessment Report <span class="version-tag">v1.0</span></div></div>
+            </header>
+
+            <div class="section-heading">
+              <div class="section-kicker">CVSS Scoring Methodology</div>
+              <h2><span class="section-num">05</span>Appendix C: Severity Rating Details</h2>
+              <div class="heading-rule" aria-hidden="true"><div class="r-primary"></div><div class="r-secondary"></div></div>
+            </div>
+
+            <p class="muted-note mb-md">
+              The Common Vulnerability Scoring System (CVSS) is an open industry standard for
+              scoring security vulnerabilities on a scale from 0.0 to 10.0 so engineering teams can
+              prioritize remediation systematically.
+            </p>
+
+            <div class="severity-detail-item">
+              <div class="severity-detail-head">
+                <div class="severity-swatch-wrap"><span class="severity-swatch bg-critical"></span><span class="sev-label sev-critical" style="font-size: 13.5px;">Critical</span></div>
+                <span class="prop-bar-meta" style="color: var(--ink); font-weight: 600;">CVSS 9.0 – 10.0</span>
+              </div>
+              <div class="severity-detail-cols">
+                <ul>
+                  <li>A successful attack may lead to complete system compromise or cross-tenant data breach.</li>
+                  <li>Exploitation can be performed remotely over untrusted networks such as the Internet.</li>
+                  <li>Exploitation is straightforward and requires minimal or no special privileges.</li>
+                </ul>
+                <div>
+                  <strong style="font-size: 11px; color: var(--ink); display: block; margin-bottom: 4px;">Representative Examples</strong>
+                  <ul class="examples-list">
+                    <li>Microsoft IIS 6.0 Buffer Overflow (CVE-2017-7269) — 10.0</li>
+                    <li>VMware Guest-to-Host Escape (CVE-2012-1516) — 9.9</li>
+                    <li>GNU Bash “Shellshock” (CVE-2014-6271) — 9.8</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="severity-detail-item">
+              <div class="severity-detail-head">
+                <div class="severity-swatch-wrap"><span class="severity-swatch bg-high"></span><span class="sev-label sev-high" style="font-size: 13.5px;">High</span></div>
+                <span class="prop-bar-meta" style="color: var(--ink); font-weight: 600;">CVSS 7.0 – 8.9</span>
+              </div>
+              <div class="severity-detail-cols">
+                <ul>
+                  <li>Significant direct impact on confidentiality, integrity, or availability of sensitive data.</li>
+                  <li>May yield elevated application privileges or unauthorized access to protected APIs.</li>
+                </ul>
+                <div>
+                  <strong style="font-size: 11px; color: var(--ink); display: block; margin-bottom: 4px;">Representative Examples</strong>
+                  <ul class="examples-list">
+                    <li>Cisco IOS Arbitrary Command Execution (CVE-2012-0384) — 8.8</li>
+                    <li>OpenSSL Heartbleed Disclosure (CVE-2014-0160) — 7.5</li>
+                    <li>SSL/TLS MITM Vulnerability (CVE-2014-0224) — 7.4</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="severity-detail-item">
+              <div class="severity-detail-head">
+                <div class="severity-swatch-wrap"><span class="severity-swatch bg-medium"></span><span class="sev-label sev-medium" style="font-size: 13.5px;">Medium</span></div>
+                <span class="prop-bar-meta" style="color: var(--ink); font-weight: 600;">CVSS 4.0 – 6.9</span>
+              </div>
+              <div class="severity-detail-cols">
+                <ul>
+                  <li>Requires specific user privileges, configuration conditions, or chained steps to exploit.</li>
+                  <li>Moderately impacts confidentiality, integrity, or browser-side security boundaries.</li>
+                </ul>
+                <div>
+                  <strong style="font-size: 11px; color: var(--ink); display: block; margin-bottom: 4px;">Representative Examples</strong>
+                  <ul class="examples-list">
+                    <li>MySQL Stored SQL Injection (CVE-2013-0375) — 6.4</li>
+                    <li>Joomla Directory Traversal (CVE-2010-0467) — 5.8</li>
+                    <li>Apache Tomcat XML Parser Issue (CVE-2009-0783) — 4.2</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="severity-detail-item">
+              <div class="severity-detail-head">
+                <div class="severity-swatch-wrap"><span class="severity-swatch bg-low"></span><span class="sev-label sev-low" style="font-size: 13.5px;">Low</span></div>
+                <span class="prop-bar-meta" style="color: var(--ink); font-weight: 600;">CVSS 0.1 – 3.9</span>
+              </div>
+              <div class="severity-detail-cols">
+                <ul>
+                  <li>Minimal direct impact on confidentiality, integrity, or availability on its own.</li>
+                  <li>Typically involves defense-in-depth omissions such as missing HTTP headers or DNS hardening.</li>
+                </ul>
+                <div>
+                  <strong style="font-size: 11px; color: var(--ink); display: block; margin-bottom: 4px;">Representative Examples</strong>
+                  <ul class="examples-list">
+                    <li>Missing Content-Security-Policy (CSP) response header</li>
+                    <li>DNSSEC not enabled on primary application zone</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="severity-detail-item">
+              <div class="severity-detail-head">
+                <div class="severity-swatch-wrap"><span class="severity-swatch bg-none"></span><span class="sev-label sev-none" style="font-size: 13.5px;">None</span></div>
+                <span class="prop-bar-meta" style="color: var(--ink); font-weight: 600;">CVSS 0.0</span>
+              </div>
+              <div class="severity-detail-cols">
+                <ul>
+                  <li>Informational observations that do not represent a direct exploitable vulnerability.</li>
+                  <li>Useful as architectural context or future defense-in-depth hardening guidance.</li>
+                </ul>
+                <div>
+                  <strong style="font-size: 11px; color: var(--ink); display: block; margin-bottom: 4px;">Representative Examples</strong>
+                  <ul class="examples-list">
+                    <li>Server version banner disclosure (e.g., IIS / Nginx build string)</li>
+                    <li>Informational open port inventory and TLS cipher suite listing</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <footer class="sheet-footer">
+            <span class="footer-classification">Confidential</span>
+            <span class="footer-page">Page 14</span>
+            <span>© 2026 Vorombetech Solutions Pvt. Ltd.</span>
+          </footer>
+        </section>
+
+        <!-- =================================================================
+             PAGE 15 — TRENDING VULNETRA ORANGE CLOSING / THANK YOU PAGE
+             ================================================================= -->
+        <section class="report-sheet closing-sheet">
+          <div class="top-accent-rule" aria-hidden="true"></div>
+          <div class="closing-dot-grid" aria-hidden="true"></div>
+          <div class="cover-bottom-bar" aria-hidden="true"></div>
+
+          <div class="closing-top">
+            <span>VOROMBETECH / ATP HR TECH PVT LTD / FEB 2026</span>
+            <span class="label-orange-deep" style="font-weight: 600;">END OF REPORT</span>
+          </div>
+
+          <div class="closing-main">
+            <!-- Hero Closing Bento Card -->
+            <div class="closing-banner">
+              <div>
+                <div class="cover-kicker" style="margin-bottom: 12px;">Partnership &amp; Next Steps</div>
+                <h2 class="closing-title">Thank <span>You</span></h2>
+                <div class="closing-rule" aria-hidden="true">
+                  <div class="r-primary"></div>
+                  <div class="r-secondary"></div>
+                </div>
+                <p class="closing-sub">For trusting us with your security</p>
+                <p class="closing-body">
+                  We appreciate the opportunity to strengthen your organization’s security posture
+                  and look forward to supporting your engineering team through remediation and
+                  verification retesting.
+                </p>
+              </div>
+
+              <!-- Company Eye-Shield Emblem -->
+              <div class="cover-visual" aria-hidden="true">
+                <svg width="152" height="114" viewBox="0 0 320 240" fill="none">
+                  <defs>
+                    <radialGradient id="closeShieldGrad" cx="50%" cy="48%" r="54%">
+                      <stop offset="0%" stop-color="#0891B2" />
+                      <stop offset="55%" stop-color="#0E4F6E" />
+                      <stop offset="100%" stop-color="#0F172A" />
+                    </radialGradient>
+                    <linearGradient id="closeOrangeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                      <stop offset="0%" stop-color="#EA580C" />
+                      <stop offset="50%" stop-color="#F97316" />
+                      <stop offset="100%" stop-color="#EA580C" />
+                    </linearGradient>
+                  </defs>
+                  <path d="M36 100C82 96 110 20 160 20C210 20 238 96 284 100C238 100 206 31 160 31C114 31 82 100 36 100Z" fill="url(#closeOrangeGrad)" />
+                  <path d="M16 113H48C88 113 114 45 160 45C206 45 232 113 272 113H304" stroke="url(#closeOrangeGrad)" stroke-width="10.5" stroke-linecap="round" />
+                  <path d="M32 129H58C94 129 116 193 160 193C204 193 226 129 262 129H288" stroke="url(#closeOrangeGrad)" stroke-width="10" stroke-linecap="round" />
+                  <path d="M48 142C88 146 114 218 160 218C206 218 232 146 272 142C232 142 204 207 160 207C116 207 88 142 48 142Z" fill="url(#closeOrangeGrad)" />
+                  <path d="M160 66C144 79 128 84 114 85V120C114 146 134 164 160 173C186 164 206 146 206 120V85C192 84 176 79 160 66Z" fill="url(#closeShieldGrad)" stroke="#0F172A" stroke-width="2.5" />
+                  <path d="M160 71C145.5 82.5 131 87 118.5 88V120C118.5 143.5 136 159.5 160 168C184 159.5 201.5 143.5 201.5 120V88C189 87 174.5 82.5 160 71Z" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-opacity="0.92" />
+                  <circle cx="160" cy="116" r="22" fill="#38BDF8" opacity="0.22" />
+                  <circle cx="160" cy="112" r="8.5" fill="#FFFFFF" />
+                  <path d="M155.5 118H164.5L167 135C167 135.8 166.3 136.5 165.5 136.5H154.5C153.7 136.5 153 135.8 153 135L155.5 118Z" fill="#FFFFFF" />
+                </svg>
+              </div>
+            </div>
+
+            <!-- Bold Carbon Brand Ribbon -->
+            <div class="closing-brand-bar">
+              <div class="brand-lockup">
+                <svg width="28" height="28" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                  <path d="M9 19.5C6.2 19.5 4 21.7 4 24.4C4 27 6.1 29 8.7 29H12.2" stroke="#A1A1AA" stroke-width="2.2" stroke-linecap="round" />
+                  <path d="M27.3 29C29.9 29 32 26.9 32 24.2C32 21.6 29.9 19.5 27.3 19.5" stroke="#A1A1AA" stroke-width="2.2" stroke-linecap="round" />
+                  <path d="M11 10.5L18 26.5L25 10.5" stroke="#F97316" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+                  <rect x="24.5" y="6" width="2.8" height="2.8" rx="0.5" fill="#F97316" />
+                  <rect x="28.5" y="7.5" width="2.2" height="2.2" rx="0.4" fill="#FDBA74" />
+                </svg>
+                <div>
+                  <div class="closing-brand-name">VOROMBE<span>TECH</span> SOLUTIONS PVT. LTD.</div>
+                </div>
+              </div>
+              <div class="closing-brand-tagline">Cybersecurity Excellence Since 2020</div>
+            </div>
+
+            <!-- 3-Column Bento Contact Cards -->
+            <div class="closing-bento-contacts">
+              <div class="contact-card">
+                <div class="contact-idx">01 · HEADQUARTERS</div>
+                <div class="contact-val">Gurugram, India</div>
+                <div class="contact-sub">Global Operations Center</div>
+              </div>
+              <div class="contact-card">
+                <div class="contact-idx">02 · CONTACT LINE</div>
+                <div class="contact-val" style="font-family: var(--font-mono); font-variant-numeric: tabular-nums;">+91 7303933635</div>
+                <div class="contact-sub">24/7 Security Hotline</div>
+              </div>
+              <div class="contact-card">
+                <div class="contact-idx">03 · ENTERPRISE EMAIL</div>
+                <div class="contact-val">Enterprise Support</div>
+                <div class="contact-sub label-orange-deep" style="font-family: var(--font-mono); font-weight: 500;">security@vorombetech.com</div>
+              </div>
+            </div>
+          </div>
+
+          <footer class="sheet-footer" style="margin-top: 0;">
+            <span class="footer-classification">Confidential &amp; Proprietary</span>
+            <span>© 2026 Vorombetech Solutions Pvt. Ltd. All Rights Reserved.</span>
+          </footer>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>
